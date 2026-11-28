@@ -70,7 +70,7 @@ Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its ow
 | God | Its job | Basic | Skill | Ultimate |
 |---|---|---|---|---|
 | 🪽 Hermes | Tempo: SP, speed, and a way past the Guardians | Caduceus Tap: single, 2 SP | Winged Sandals: heavy single, Haste all 2 turns | Psychopomp: all, strip Shield and Taunt |
-| 🏆 Nike | SP battery and the team's attack | Winged Javelin: single, 2 SP | Swift Victory: single, ATK Up all 2 turns | Laurel of Victory: heal all 25%, Haste and ATK Up all 2 turns |
+| 🏆 Nike | SP battery and the team's attack | Winged Javelin: single, 2 SP | Swift Victory: single, ATK Up all 2 turns | Laurel of Victory: heal all 15%, Haste all 2 turns |
 | 🏹 Artemis | The hunter | Moonlit Shot: single, ignores 30% PHYS RES | Silver Arrow: heavy single, Exposed 2 turns | The Hunt: massive single, ignores 50% PHYS RES |
 | 🍇 Dionysus | Madness | Thyrsus Strike: single, 35% Bleed | Maenad Frenzy: single, 60% Confuse 2 turns | Bacchic Revel: all + Bleed, Weaken 2 turns |
 | ☀️ Apollo | The cleanser | Sunbeam: single, 30% Burn | Healing Light: heal one 30% + 120, cleanse | Chariot of the Sun: all + Burn, heal all 20%, cleanse all |

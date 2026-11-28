@@ -9,7 +9,7 @@
   "effects": [
     {
       "type": "damage",
-      "mult": 1.6,
+      "mult": 1.8,
       "toughness": 20
     },
     {
