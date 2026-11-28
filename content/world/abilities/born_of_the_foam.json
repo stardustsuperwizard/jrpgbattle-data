@@ -4,7 +4,7 @@
   "type": "ultimate",
   "target": "all_enemies",
   "element": "water",
-  "description": "Magic DMG to all enemies with a 50% chance to Confuse them for 2 turns; heal all allies 15% Max HP.",
+  "description": "Magic DMG to all enemies with a 50% chance to Confuse them for 2 turns; heal all allies 25% Max HP.",
   "effects": [
     {
       "type": "damage",
@@ -19,7 +19,7 @@
     },
     {
       "type": "heal",
-      "pctMaxHp": 0.15,
+      "pctMaxHp": 0.25,
       "on": "all_allies"
     }
   ]
