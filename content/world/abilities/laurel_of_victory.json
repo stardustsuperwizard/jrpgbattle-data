@@ -2,21 +2,23 @@
   "id": "laurel_of_victory",
   "name": "Laurel of Victory",
   "type": "ultimate",
-  "target": "blast",
+  "target": "all_allies",
   "element": "wind",
-  "splash": 0.5,
-  "description": "Heavy Physical DMG to an enemy and half to adjacent enemies; all allies gain ATK Up for 2 turns.",
+  "description": "Heal all allies 25% Max HP and grant them Haste and ATK Up for 2 turns.",
   "effects": [
     {
-      "type": "damage",
-      "mult": 3.8,
-      "toughness": 30
+      "type": "heal",
+      "pctMaxHp": 0.25
+    },
+    {
+      "type": "status",
+      "status": "haste",
+      "duration": 2
     },
     {
       "type": "status",
       "status": "atk_up",
-      "duration": 2,
-      "on": "all_allies"
+      "duration": 2
     }
   ]
 }

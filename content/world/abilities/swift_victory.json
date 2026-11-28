@@ -4,18 +4,18 @@
   "type": "skill",
   "target": "enemy",
   "element": "wind",
-  "description": "Physical DMG to one enemy with high Toughness damage; gain Haste for 2 turns.",
+  "description": "Physical DMG to one enemy; all allies gain ATK Up for 2 turns.",
   "effects": [
     {
       "type": "damage",
-      "mult": 2.6,
-      "toughness": 25
+      "mult": 1.4,
+      "toughness": 20
     },
     {
       "type": "status",
-      "status": "haste",
+      "status": "atk_up",
       "duration": 2,
-      "on": "self"
+      "on": "all_allies"
     }
   ]
 }

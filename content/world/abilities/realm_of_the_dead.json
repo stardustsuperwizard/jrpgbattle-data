@@ -4,11 +4,11 @@
   "type": "ultimate",
   "target": "all_enemies",
   "element": "dark",
-  "description": "Magic DMG to all enemies and Burn them for 3 turns; call Shades to his side up to 2, and bring those standing back to full HP.",
+  "description": "Magic DMG to all enemies, Burn them for 3 turns and Curse them for 2: half their MAG RES.",
   "effects": [
     {
       "type": "damage",
-      "mult": 1.6,
+      "mult": 2,
       "toughness": 20
     },
     {
@@ -17,11 +17,9 @@
       "duration": 3
     },
     {
-      "type": "summon",
-      "unit": "shade",
-      "count": 2,
-      "max": 2,
-      "statsShare": 0.35
+      "type": "status",
+      "status": "curse",
+      "duration": 2
     }
   ]
 }

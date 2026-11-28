@@ -2,35 +2,35 @@
   "id": "aphrodite",
   "name": "Aphrodite",
   "role": "Enchantress",
-  "class": "Support",
+  "class": "Controller",
   "characterGroup": "Gods of Olympus",
   "sprite": "🌹",
   "reach": "melee",
   "damageType": "magic",
-  "maxHp": 1050,
-  "physAtk": 83,
-  "magAtk": 110,
+  "maxHp": 1100,
+  "physAtk": 105,
+  "magAtk": 140,
   "physRes": 64,
   "magRes": 86,
   "spd": 106,
   "maxEnergy": 100,
   "growth": {
-    "maxHp": 84,
-    "physAtk": 8,
-    "magAtk": 10,
+    "maxHp": 88,
+    "physAtk": 10,
+    "magAtk": 13,
     "physRes": 5,
     "magRes": 7,
     "spd": 1
   },
   "abilities": [
     "charm",
-    "embrace",
+    "girdle_of_desire",
     "born_of_the_foam"
   ],
   "defaultLoadout": {
-    "weapon": "war_blade",
-    "armour": "plate_mail",
+    "weapon": "mage_staff",
+    "armour": "mystic_robe",
     "boots": "wind_boots",
-    "charm": "giant_belt"
+    "charm": "war_charm"
   }
 }

@@ -3,13 +3,19 @@
   "name": "Charm",
   "type": "basic",
   "target": "enemy",
-  "spGain": 2,
-  "description": "Deal Magic DMG to one enemy. Gain 2 SP instead of 1.",
+  "element": "water",
+  "description": "Deal Magic DMG to one enemy with a 25% chance to Confuse it for 1 turn.",
   "effects": [
     {
       "type": "damage",
       "mult": 1,
       "toughness": 10
+    },
+    {
+      "type": "status",
+      "status": "confuse",
+      "duration": 1,
+      "chance": 0.25
     }
   ]
 }
