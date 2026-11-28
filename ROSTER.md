@@ -11,18 +11,18 @@ Every champion has its own speed, different from each other and from the core he
 | Champion | Class | Role | Damage type | Spd | HP | PHYS ATK | MAG ATK | PHYS RES | MAG RES |
 |---|---|---|---|---|---|---|---|---|---|
 | 🪽 Hermes | Support | Messenger | Physical | 124 | 980 | 135 | 101 | 75 | 55 |
-| 🏆 Nike | Striker | Winged Victory | Physical | 122 | 960 | 150 | 113 | 71 | 53 |
+| 🏆 Nike | Support | Winged Victory | Physical | 122 | 1000 | 125 | 94 | 71 | 53 |
 | 🏹 Artemis | Striker | Huntress | Physical | 116 | 1000 | 155 | 116 | 75 | 55 |
 | 🍇 Dionysus | Controller | Reveller | Physical | 112 | 1150 | 150 | 113 | 81 | 60 |
 | ☀️ Apollo | Support | Sun Healer | Magic | 110 | 1100 | 83 | 110 | 68 | 92 |
 | 🗡️ Ares | Striker | War God | Physical | 108 | 1400 | 140 | 105 | 109 | 81 |
-| 🌹 Aphrodite | Support | Enchantress | Magic | 106 | 1050 | 83 | 110 | 64 | 86 |
+| 🌹 Aphrodite | Controller | Enchantress | Magic | 106 | 1100 | 105 | 140 | 64 | 86 |
 | ⚡ Zeus | Striker | Sky King | Magic | 104 | 1000 | 120 | 160 | 55 | 75 |
 | 🌾 Demeter | Support | Harvest Mother | Magic | 101 | 1150 | 79 | 105 | 68 | 92 |
 | 👑 Hera | Guardian | Queen of Heaven | Physical | 100 | 1500 | 120 | 90 | 129 | 95 |
 | 🦉 Athena | Guardian | Strategist | Physical | 98 | 1450 | 115 | 86 | 138 | 102 |
 | 🔱 Poseidon | Controller | Sea King | Magic | 97 | 1150 | 109 | 145 | 68 | 92 |
-| 💀 Hades | Controller | Underworld King | Magic | 94 | 1150 | 109 | 145 | 64 | 86 |
+| 💀 Hades | Striker | Underworld King | Magic | 94 | 1150 | 109 | 145 | 64 | 86 |
 | 🌸 Persephone | Controller | Queen of Two Realms | Magic | 92 | 1100 | 113 | 150 | 61 | 83 |
 | 🔥 Hestia | Guardian | Hearth Keeper | Magic | 90 | 1500 | 90 | 120 | 98 | 132 |
 | 🔨 Hephaestus | Guardian | Smith | Physical | 88 | 1550 | 130 | 98 | 126 | 94 |
@@ -55,9 +55,9 @@ Roster 0.24.0 settles the roles on four classes, after the four roles of 4th-edi
 | Class | D&D's role | Its job | Gods |
 |---|---|---|---|
 | Guardian | Defender | Takes the hits: Taunt, shields, Guard | Hera, Athena (bruiser), Hestia, Hephaestus |
-| Striker | Striker | Damage, most of it on one target | Nike, Artemis, Ares (bruiser), Zeus |
-| Support | Leader | Heals, buffs and SP | Hermes, Apollo, Aphrodite, Demeter |
-| Controller | Controller | Shapes the fight: Freeze, Slow, Confuse, Sunder, summons | Dionysus, Poseidon, Persephone, Hades |
+| Striker | Striker | Damage, most of it on one target | Artemis, Ares (bruiser), Zeus, Hades |
+| Support | Leader | Heals, buffs and SP | Hermes, Nike, Apollo, Demeter |
+| Controller | Controller | Shapes the fight: Freeze, Slow, Confuse, Sunder | Dionysus, Aphrodite, Poseidon, Persephone |
 
 **Picks:** the bot's pick takes one god of each class before a second of any (jrpg-battle's `botPick`). With four classes and teams of four, every bot team is one god from each.
 
@@ -65,46 +65,42 @@ Roster 0.24.0 settles the roles on four classes, after the four roles of 4th-edi
 
 ## The kits (roster 0.24.0)
 
-Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its own, with the new statuses and penetration, instead of the same few statuses at bigger sizes. Hermes stays a Support, with a support kit of his own: tempo for his team. Roster 0.26.0 reworks the sixteenth, Hades: he summons Shades (jrpg-battle 0.60.0, its decision 0101) and moves from Striker to Controller, since his minions shape the fight rather than deal its damage. The sixteen divide four to a class.
+Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its own, with the new statuses and penetration, instead of the same few statuses at bigger sizes. Hermes stays a Support, with a support kit of his own: tempo for his team. Roster 0.26.0 reworked the sixteenth, Hades, into a Controller who summoned Shades (jrpg-battle 0.60.0, its decision 0101). Roster 0.30.0 takes summoning out of the roster: summons crowd a small screen. Hades returns to Striker, the dead's king who finishes what his burns start, so he and Persephone can share a team without sharing a class; Aphrodite moves from Support to Controller, the enchantress who confuses and slows; and Nike from Striker to Support, victory for her whole team. The sixteen still divide four to a class. Moving class moves the main attack to that class's level: Aphrodite's MAG ATK from 110 to 140 (a Controller's, beside Poseidon's 145), Nike's PHYS ATK from 150 to 125 (a Support's, beside Hermes's 135), each off attack three quarters of it, and Nike's critical chance goes.
 
 | God | Its job | Basic | Skill | Ultimate |
 |---|---|---|---|---|
 | 🪽 Hermes | Tempo: SP, speed, and a way past the Guardians | Caduceus Tap: single, 2 SP | Winged Sandals: heavy single, Haste all 2 turns | Psychopomp: all, strip Shield and Taunt |
-| 🏆 Nike | Tempo and the team's attack | Winged Javelin: single | Swift Victory: heavy single, high Toughness damage, Haste self 2 turns | Laurel of Victory: heavy blast, ATK Up all |
+| 🏆 Nike | SP battery and the team's attack | Winged Javelin: single, 2 SP | Swift Victory: single, ATK Up all 2 turns | Laurel of Victory: heal all 15%, Haste all 2 turns |
 | 🏹 Artemis | The hunter | Moonlit Shot: single, ignores 30% PHYS RES | Silver Arrow: heavy single, Exposed 2 turns | The Hunt: massive single, ignores 50% PHYS RES |
 | 🍇 Dionysus | Madness | Thyrsus Strike: single, 35% Bleed | Maenad Frenzy: single, 60% Confuse 2 turns | Bacchic Revel: all + Bleed, Weaken 2 turns |
 | ☀️ Apollo | The cleanser | Sunbeam: single, 30% Burn | Healing Light: heal one 30% + 120, cleanse | Chariot of the Sun: all + Burn, heal all 20%, cleanse all |
 | 🗡️ Ares | The bruiser who punches through | Spear Thrust: single, ignores 10 PHYS RES | Bloodlust: heavy single, ignores 20 PHYS RES, Taunt 2 turns | Rout: heavy blast, Exposed 2 turns |
-| 🌹 Aphrodite | SP battery and buffer | Charm: single, 2 SP | Embrace: heal all 18%, ATK Up all | Born of the Foam: all, 50% Confuse 2 turns, heal all 35% |
+| 🌹 Aphrodite | Enchantment: foes who strike their own and linger | Charm: single, 25% Confuse 1 turn | Girdle of Desire: blast, Slow 2 turns | Born of the Foam: all, 50% Confuse 2 turns, heal all 15% |
 | ⚡ Zeus | The storm | Static Touch: single, 30% Shock | Thunderbolt: blast, ignores 15% MAG RES, 60% Shock | King of Olympus: heavy all, ignores 30% MAG RES, Shock |
 | 🌾 Demeter | Sustain | Golden Sickle: single, heal all 3% | Bountiful Harvest: heal one 30% + 100, Guard it 2 turns | Barren Earth: all, Weaken 2 turns, heal all 20% |
 | 👑 Hera | Raise and ward | Royal Sceptre: single, Taunt 1 turn | Queen’s Ward: shield all, heal all 5% | Peacock’s Gaze: all + RES Down, revive the fallen at 20% |
 | 🦉 Athena | Damage reduction, and a strategist's strike | Spear of Wisdom: single, ignores 30% PHYS RES | Aegis: Guard all 2 turns, a light shield, Taunt | Owl’s Gambit: heavy single, high Toughness damage, RES Down 2 turns |
-| 💀 Hades | The dead at his call | Soul Lash: single, 30% Curse 2 turns | Grasp of the Dead: single + Burn, call a Shade (up to 2) | Realm of the Dead: all + 3-turn Burn, call Shades up to 2 and heal those standing |
+| 💀 Hades | The magic finisher | Soul Lash: single, 30% Curse 2 turns | Grasp of the Dead: heavy single, ignores 20% MAG RES, Burn 2 turns | Realm of the Dead: all + 3-turn Burn, Curse 2 turns |
 | 🔱 Poseidon | The tides | Trident Jab: single, ignores 15% MAG RES | Tidal Wave: all, 40% Slow 2 turns | Earthshaker: heavy all, 50% Sunder 2 turns |
 | 🌸 Persephone | The seasons | Frost Bloom: single · in spring, Blossom | Winter’s Descent: blast, 35% Freeze · in spring, First Flowers: heal one 20% + 60, all 8% | Spring’s Return: all, 30% Freeze, heal all 15%, to spring · in spring, Pomegranate Seed: all + RES Down, back below |
 | 🔥 Hestia | The hearth | Hearth Ember: single, heal self 3% | Sacred Flame: shield all, cleanse all, Taunt 1 turn, Retaliate 1 turn | Eternal Flame: all + Burn, heal all 10% |
 | 🔨 Hephaestus | The armour breaker | Hammer Blow: single, 30% Sunder | Forge Armor: heavy shield all | Molten Hammer: massive single, ignores 40 PHYS RES, Sunder, Burn |
 
 **Owners:** each status has one or two, so it says whose kit it is.
-- ATK Up: Nike's team and Aphrodite's.
-- Haste: Hermes's team and Nike herself.
+- ATK Up: Nike's team.
+- Haste: Hermes's team and Nike's.
 - Exposed: Artemis's prey and Ares's rout.
 - Weaken: Dionysus's revel and Demeter's famine.
 - Guard: Athena's whole team and Demeter's one ally.
-- Slow: Poseidon's tide.
+- Slow: Poseidon's tide and Aphrodite's girdle.
 - Sunder: Poseidon's earthquake and Hephaestus's hammer.
 - Confuse: Dionysus and Aphrodite.
-- Curse: Hades's lash.
-- Summons: Hades's Shades, the hooded ghosts of the dungeon.
-  - **Stats:** 35% of his max HP, attacks and resistances, with the Shade's own speed and skills: Grave Chill may Freeze, and its Lament lowers the foes' RES.
-  - **The cap:** at most two stand; a summon at two heals them instead.
-  - **Limits:** they fall with him, never keep his side in the fight, and leave when a wave starts.
+- Curse: Hades's lash and his realm.
 - Taunt: the Guardians, and Ares; Hermes's Psychopomp strips it, and every Shield.
 
 Persephone's kit is unchanged: her forms already give her a job of her own.
 
-**SP batteries:** Hermes and Aphrodite's basic attacks gain 2 SP instead of 1, so they pay for their teammates' skills.
+**SP batteries:** Hermes and Nike's basic attacks gain 2 SP instead of 1, so they pay for their teammates' skills.
 
 **Two layers on an attack** (jrpg-battle decisions 0055 to 0057). The **damage type**, physical or magic, is what an attack is: each type has its own attack stat and resistance (below). The **element**, set on a skill, is the kind of force it is: fire, water, earth, wind, lightning, ice, dark or metal. An element only chooses a client's animation and sound for now, so a skill with none plays its damage type's default; Zeus's lightning is a magic hit of lightning, Hephaestus's Molten Hammer a physical hit of fire. Later an element can become its own lever for builds. What follows is the damage types. Every god and monster has a PHYS ATK and a MAG ATK instead of ATK, and a PHYS RES and a MAG RES instead of DEF. A hit is driven by the attack of its element and lowered by the resistance of the same: `physical` is PHYS ATK against PHYS RES, `magic` is MAG ATK against MAG RES. Each god has a **main attack**, of its own damage type, and an **off attack**, of the other (roster 0.21.0): the main attack is its old ATK, and the off attack three quarters of it, rounded, in its base stats and its growth alike, so Zeus has 160 MAG ATK and 120 PHYS ATK. No god has a skill of the other damage type, so the off attack drives only what reads it: a damage-over-time status of the other type (Burn and Shock are magic, Bleed physical), and later a hybrid skill or one that scales from both attacks (jrpg-battle#365). One god applies one: Hephaestus, whose Molten Hammer Burns. It carries its own `dotRatio`, 0.66 over the core's 0.5, which keeps its ticks where they were at the lower attack. (Until roster 0.24.0, Hermes's Shocks did the same, at 0.8.) A monster's two attacks still equal its old ATK. There are no weaknesses. A god fights with body and weapon (Physical: Hermes, Nike, Artemis, Dionysus, Ares, Hera, Athena, Hephaestus) or with divine power (Magic: Apollo, Aphrodite, Zeus, Demeter, Poseidon, Hades, Persephone, Hestia); the water, dark, light and wind the myths ask for are no longer approximated with ice or fire. Each god's resistances are the old DEF, 15% higher against their own damage type and 15% lower against the other, so a physical bruiser is harder to hit physically than magically. A world may still add elements, each resisted by one of the two stats.
 
@@ -129,18 +125,18 @@ In PvP each god wears a **loadout**: one item in each slot, chosen from that slo
 |---|---|---|---|---|---|
 | ⚡ Zeus | Mage Staff | Mystic Robe | War Boots | War Charm | A magic striker: all-in on magic damage |
 | 🔱 Poseidon | Mage Staff | Mystic Robe | War Boots | War Charm | A controller: magic, and attack for the tide (Wind Boots put him at a worse place in the turn order) |
-| 💀 Hades | Mage Staff | Mystic Robe | Wind Boots | Giant Belt | A controller who lasts: his burns and his Shades need him standing, and his Shades take a share of his HP |
+| 💀 Hades | Mage Staff | Mystic Robe | War Boots | War Charm | A magic striker: all-in on magic damage, his own pierce and Curse doing the rest |
 | 🏹 Artemis | Hunting Spear | Plate Mail | Wind Boots | Giant Belt | A hunter: the spear's pierce stacks with her own, and speed to strike first |
 | 🗡️ Ares | Battle Axe | Brigandine | Iron Greaves | Giant Belt | A bruiser: damage on a body that takes the taunt |
 | 🦉 Athena | Battle Axe | Brigandine | Iron Greaves | Giant Belt | A tank: her high resistances scale with percentages |
 | 🔨 Hephaestus | Battle Axe | Brigandine | Iron Greaves | Ward Charm | The armour tank: resistance on resistance |
 | ☀️ Apollo | War Blade | Mystic Robe | War Boots | War Charm | A healer who hits: flat on his low attack, magic armour |
-| 🌹 Aphrodite | War Blade | Plate Mail | Wind Boots | Giant Belt | A battery: speed and staying power, to keep the SP flowing |
+| 🌹 Aphrodite | Mage Staff | Mystic Robe | Wind Boots | War Charm | A controller who wants to confuse and slow them before they act |
 | 🪽 Hermes | Battle Axe | Plate Mail | Wind Boots | War Charm | The fastest god, made faster, with damage to spend his SP on |
 | 👑 Hera | Battle Axe | Brigandine | Iron Greaves | Ward Charm | A tank who raises the fallen: resistance on resistance (with Wind Boots she won 93% in loadouts) |
 | 🔥 Hestia | Mage Staff | Brigandine | Wind Boots | Ward Charm | The magic tank: resistance, and speed to shield before the first blow |
 | 🍇 Dionysus | Battle Axe | Plate Mail | Wind Boots | War Charm | A controller who wants to bleed and confuse them first |
-| 🏆 Nike | Battle Axe | Plate Mail | Wind Boots | War Charm | Speed to act first, damage to break with |
+| 🏆 Nike | War Blade | Plate Mail | Wind Boots | Giant Belt | A battery: speed to buff first, staying power to keep the SP flowing |
 | 🌾 Demeter | War Blade | Mystic Robe | Wind Boots | War Charm | A healer who acts early and hits back: flat on her low attack |
 | 🌸 Persephone | Mage Staff | Mystic Robe | War Boots | War Charm | A controller: all-in on magic damage |
 

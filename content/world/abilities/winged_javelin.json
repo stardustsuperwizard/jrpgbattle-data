@@ -4,7 +4,8 @@
   "type": "basic",
   "target": "enemy",
   "element": "wind",
-  "description": "Deal Physical DMG to one enemy.",
+  "spGain": 2,
+  "description": "Deal Physical DMG to one enemy. Gain 2 SP instead of 1.",
   "effects": [
     {
       "type": "damage",

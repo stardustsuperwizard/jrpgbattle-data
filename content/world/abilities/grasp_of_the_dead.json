@@ -4,24 +4,18 @@
   "type": "skill",
   "target": "enemy",
   "element": "dark",
-  "description": "Magic DMG to one enemy and Burn it for 2 turns; call a Shade to his side (at most 2).",
+  "description": "Heavy Magic DMG to one enemy, ignoring 20% of its MAG RES, and Burn it for 2 turns.",
   "effects": [
     {
       "type": "damage",
-      "mult": 1.4,
-      "toughness": 20
+      "mult": 3.2,
+      "toughness": 20,
+      "pierce": 20
     },
     {
       "type": "status",
       "status": "burn",
       "duration": 2
-    },
-    {
-      "type": "summon",
-      "unit": "shade",
-      "count": 1,
-      "max": 2,
-      "statsShare": 0.35
     }
   ]
 }

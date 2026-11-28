@@ -2,23 +2,22 @@
   "id": "nike",
   "name": "Nike",
   "role": "Winged Victory",
-  "class": "Striker",
+  "class": "Support",
   "characterGroup": "Gods of Olympus",
   "sprite": "🏆",
   "reach": "ranged",
   "damageType": "physical",
-  "maxHp": 960,
-  "physAtk": 150,
-  "magAtk": 113,
+  "maxHp": 1000,
+  "physAtk": 125,
+  "magAtk": 94,
   "physRes": 71,
   "magRes": 53,
   "spd": 122,
   "maxEnergy": 120,
-  "critRate": 0.2,
   "growth": {
-    "maxHp": 77,
-    "physAtk": 13,
-    "magAtk": 10,
+    "maxHp": 80,
+    "physAtk": 11,
+    "magAtk": 8,
     "physRes": 6,
     "magRes": 4,
     "spd": 1
@@ -29,9 +28,9 @@
     "laurel_of_victory"
   ],
   "defaultLoadout": {
-    "weapon": "war_axe",
+    "weapon": "war_blade",
     "armour": "plate_mail",
     "boots": "wind_boots",
-    "charm": "war_charm"
+    "charm": "giant_belt"
   }
 }

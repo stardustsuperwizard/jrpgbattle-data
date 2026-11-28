@@ -1,0 +1,21 @@
+{
+  "id": "girdle_of_desire",
+  "name": "Girdle of Desire",
+  "type": "skill",
+  "target": "blast",
+  "element": "water",
+  "splash": 0.5,
+  "description": "Magic DMG to an enemy and half to adjacent enemies, and Slow them for 2 turns: smitten, they linger.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 1.8,
+      "toughness": 20
+    },
+    {
+      "type": "status",
+      "status": "slow",
+      "duration": 2
+    }
+  ]
+}
