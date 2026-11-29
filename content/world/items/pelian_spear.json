@@ -1,0 +1,15 @@
+{
+  "id": "pelian_spear",
+  "name": "Pelian Spear",
+  "icon": "🔱",
+  "cost": 3250,
+  "slot": "weapon",
+  "tier": 3,
+  "stats": {
+    "physAtk": 40,
+    "magAtk": 40
+  },
+  "components": [
+    "war_blade"
+  ]
+}

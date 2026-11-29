@@ -108,39 +108,39 @@ Persephone's kit is unchanged: her forms already give her a job of her own.
 
 ## PvP gear
 
-In PvP each god wears a **loadout**: one item in each slot, chosen from that slot's **pool** after the team pick, blind, with its own timer (jrpg-battle decisions 0058 and 0059; against the bot from jrpg-battle 0.23.0, online later). The pool is the Labyrinth's tier, three sidegrades a slot on one budget (four for the weapon), which the campaign shop also sells from floor 6 (DUNGEON.md). The ladder above it (the Bronze Spear and up) is PvE-only, so the strongest campaign gear is never a free pick.
+In PvP each god wears a **loadout**: one item in each slot, chosen from that slot's **pool** after the team pick, blind, with its own timer (jrpg-battle decisions 0058 and 0059). From roster 0.32.0 the pool is the **legendary tier**, as in League of Legends: named items from the myths, four a slot on one budget (five for the weapon), which the campaign shop sells from the Marsh down (DUNGEON.md). The basic and advanced tiers below are what a campaign builds through; the special tier above (the Olympian Laurel, a tournament victor's wreath) is no pool's yet, waiting for modes that choose their own tiers and for items an account owns. Legendaries have no passives yet (jrpg-battle#481), so each is told apart by its stats:
 
-| Slot | Flat, for low stats | Percentage, for high stats | The third way |
-|---|---|---|---|
-| Weapon | ⚔️ War Blade: +25 PHYS and MAG ATK | 🪓 Battle Axe: +26% PHYS ATK | 🪄 Mage Staff: +21% MAG ATK |
-| Armour | 🛡️ Plate Mail: +30 PHYS, +15 MAG RES | 🥋 Brigandine: +30% both RES | 👘 Mystic Robe: +15 PHYS, +30 MAG RES |
-| Boots | 🪽 Wind Boots: +10 SPD | 🥾 Iron Greaves: +15% HP, +12% both RES | 👢 War Boots: +10% both ATK |
-| Charm | ❤️ Giant Belt: +400 HP | 🔰 Ward Charm: +36% both RES | 🔥 War Charm: +15% both ATK |
+| Slot | Legendaries |
+|---|---|
+| Weapon | 🔱 Pelian Spear: +40 PHYS and MAG ATK · 🏹 Bow of Heracles: +26% PHYS ATK, +6 SPD · 🌙 Harpe of Perseus: +26% PHYS ATK, 30 PHYS pierce · 🪄 Staff of Circe: +34% MAG ATK · 🔥 Torch of Hecate: +21% MAG ATK, 30 MAG pierce |
+| Armour | 🦁 Hide of the Nemean Lion: +48 PHYS, +24 MAG RES · 👘 Robe of Medea: +24 PHYS, +48 MAG RES · 🛡️ Armour of Achilles: +48% both RES · 🐏 Golden Fleece: +25% both RES, +300 HP |
+| Boots | 🪽 Talaria: +16 SPD · 🩴 Sandals of Hermes' Herald: +10 SPD, +240 HP · 🥾 Greaves of Achilles: +15% HP, +12% both RES, +6 SPD · 👢 Winged Boots of Daedalus: +10% both ATK, +6 SPD |
+| Charm | 🍎 Golden Apple: +640 HP · 🎗️ Girdle of Hippolyta: +15% PHYS ATK, +240 HP · 📿 Necklace of Harmonia: +15% MAG ATK, +240 HP · 🌱 Sprig of Moly: +36% both RES, +240 HP |
 
-**The weapon's fourth way: 🎯 Hunting Spear** (roster 0.23.0): its wearer's hits ignore 50% of the target's PHYS or MAG RES (`physPierce` and `magPierce` 50: penetration, jrpg-battle 0.55.0, its decision 0095). It is the counter-pick: against a Guardian in Brigandine it does about what the Battle Axe's +26% does, and against a lightly armoured team much less. It stacks with a skill's own penetration, so Artemis's The Hunt (50%) goes through all of a target's PHYS RES with it, and her default carries it from roster 0.24.0.
+Flat bonuses favour a god with low stats, percentages one with high stats, and pierce is the counter-pick against a team in heavy armour; the pierce stacks with a skill's own penetration (jrpg-battle decision 0095), so Artemis's The Hunt (50%) and the Harpe go through 80% of a target's PHYS RES.
 
-**Each god's default loadout** leans into its kit, so a god is ready to play without anyone opening the loadout screen (`defaultLoadout`; the bot wears it too):
+**Each god's default loadout** leans into its kit, so a god is ready to play without anyone opening the loadout screen (`defaultLoadout`; the bot wears it too). Roster 0.32.0 gives each god the legendary its old advanced default builds into, a magic god's War Charm becoming the Necklace of Harmonia and a physical god's the Girdle of Hippolyta:
 
 | God | Weapon | Armour | Boots | Charm | Why |
 |---|---|---|---|---|---|
-| ⚡ Zeus | Mage Staff | Mystic Robe | War Boots | War Charm | A magic striker: all-in on magic damage |
-| 🔱 Poseidon | Mage Staff | Mystic Robe | War Boots | War Charm | A controller: magic, and attack for the tide (Wind Boots put him at a worse place in the turn order) |
-| 💀 Hades | Mage Staff | Mystic Robe | War Boots | War Charm | A magic striker: all-in on magic damage, his own pierce and Curse doing the rest |
-| 🏹 Artemis | Hunting Spear | Plate Mail | Wind Boots | Giant Belt | A hunter: the spear's pierce stacks with her own, and speed to strike first |
-| 🗡️ Ares | Battle Axe | Brigandine | Iron Greaves | Giant Belt | A bruiser: damage on a body that takes the taunt |
-| 🦉 Athena | Battle Axe | Brigandine | Iron Greaves | Giant Belt | A tank: her high resistances scale with percentages |
-| 🔨 Hephaestus | Battle Axe | Brigandine | Iron Greaves | Ward Charm | The armour tank: resistance on resistance |
-| ☀️ Apollo | War Blade | Mystic Robe | War Boots | War Charm | A healer who hits: flat on his low attack, magic armour |
-| 🌹 Aphrodite | Mage Staff | Mystic Robe | Wind Boots | War Charm | A controller who wants to confuse and slow them before they act |
-| 🪽 Hermes | Battle Axe | Plate Mail | Wind Boots | War Charm | The fastest god, made faster, with damage to spend his SP on |
-| 👑 Hera | Battle Axe | Brigandine | Iron Greaves | Ward Charm | A tank who raises the fallen: resistance on resistance (with Wind Boots she won 93% in loadouts) |
-| 🔥 Hestia | Mage Staff | Brigandine | Wind Boots | Ward Charm | The magic tank: resistance, and speed to shield before the first blow |
-| 🍇 Dionysus | Battle Axe | Plate Mail | Wind Boots | War Charm | A controller who wants to bleed and confuse them first |
-| 🏆 Nike | War Blade | Plate Mail | Wind Boots | Giant Belt | A battery: speed to buff first, staying power to keep the SP flowing |
-| 🌾 Demeter | War Blade | Mystic Robe | Wind Boots | War Charm | A healer who acts early and hits back: flat on her low attack |
-| 🌸 Persephone | Mage Staff | Mystic Robe | War Boots | War Charm | A controller: all-in on magic damage |
+| ⚡ Zeus | Staff of Circe | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A magic striker: all-in on magic damage |
+| 🔱 Poseidon | Staff of Circe | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A controller: magic, and attack for the tide |
+| 💀 Hades | Staff of Circe | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A magic striker: all-in on magic damage, his own pierce and Curse doing the rest |
+| 🏹 Artemis | Harpe of Perseus | Hide of the Nemean Lion | Talaria | Golden Apple | A hunter: the Harpe's pierce stacks with her own, and speed to strike first |
+| 🗡️ Ares | Bow of Heracles | Armour of Achilles | Greaves of Achilles | Golden Apple | A bruiser: damage on a body that takes the taunt |
+| 🦉 Athena | Bow of Heracles | Armour of Achilles | Greaves of Achilles | Golden Apple | A tank: her high resistances scale with percentages |
+| 🔨 Hephaestus | Bow of Heracles | Armour of Achilles | Greaves of Achilles | Sprig of Moly | The armour tank: resistance on resistance |
+| ☀️ Apollo | Pelian Spear | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A healer who hits: flat on his low attack, magic armour |
+| 🌹 Aphrodite | Staff of Circe | Robe of Medea | Talaria | Necklace of Harmonia | A controller who wants to confuse and slow them before they act |
+| 🪽 Hermes | Bow of Heracles | Hide of the Nemean Lion | Talaria | Girdle of Hippolyta | The fastest god, made faster, with damage to spend his SP on |
+| 👑 Hera | Bow of Heracles | Armour of Achilles | Greaves of Achilles | Sprig of Moly | A tank who raises the fallen: resistance on resistance |
+| 🔥 Hestia | Staff of Circe | Armour of Achilles | Talaria | Sprig of Moly | The magic tank: resistance, and speed to shield before the first blow |
+| 🍇 Dionysus | Bow of Heracles | Hide of the Nemean Lion | Talaria | Girdle of Hippolyta | A controller who wants to bleed and confuse them first |
+| 🏆 Nike | Pelian Spear | Hide of the Nemean Lion | Talaria | Golden Apple | A battery: speed to buff first, staying power to keep the SP flowing |
+| 🌾 Demeter | Pelian Spear | Robe of Medea | Talaria | Necklace of Harmonia | A healer who acts early and hits back: flat on her low attack |
+| 🌸 Persephone | Staff of Circe | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A controller: all-in on magic damage |
 
-**Its numbers are in jrpgbattle-balance** (from 2026-11-26): the budget check of this pool (every option the best for some god, none for all), each god's win rates, speed and turn order, and the history of each balance pass, in its ROSTER.md. This file says who the gods are; that one what they score.
+**Its numbers are in jrpgbattle-balance** (from 2026-11-26): the budget check of this pool (every option the best for some god, none for all), each god's win rates, speed and turn order, and the history of each balance pass, in its ROSTER.md. This file says who the gods are; that one what they score. The legendary pool is new in roster 0.32.0 and not yet measured there.
 
 ## Monsters
 

@@ -1,0 +1,18 @@
+{
+  "id": "golden_fleece",
+  "name": "Golden Fleece",
+  "icon": "🐏",
+  "cost": 3250,
+  "slot": "armour",
+  "tier": 3,
+  "stats": {
+    "maxHp": 300
+  },
+  "statsPct": {
+    "physRes": 0.25,
+    "magRes": 0.25
+  },
+  "components": [
+    "brigandine"
+  ]
+}

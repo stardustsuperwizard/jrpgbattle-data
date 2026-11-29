@@ -1,0 +1,17 @@
+{
+  "id": "harpe_of_perseus",
+  "name": "Harpe of Perseus",
+  "icon": "🌙",
+  "cost": 3250,
+  "slot": "weapon",
+  "tier": 3,
+  "stats": {
+    "physPierce": 30
+  },
+  "statsPct": {
+    "physAtk": 0.26
+  },
+  "components": [
+    "hunting_spear"
+  ]
+}

@@ -28,9 +28,9 @@
     "bacchic_revel"
   ],
   "defaultLoadout": {
-    "weapon": "war_axe",
-    "armour": "plate_mail",
-    "boots": "wind_boots",
-    "charm": "war_charm"
+    "weapon": "bow_of_heracles",
+    "armour": "nemean_hide",
+    "boots": "talaria",
+    "charm": "girdle_of_hippolyta"
   }
 }

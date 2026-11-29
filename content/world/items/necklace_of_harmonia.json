@@ -1,0 +1,17 @@
+{
+  "id": "necklace_of_harmonia",
+  "name": "Necklace of Harmonia",
+  "icon": "📿",
+  "cost": 3250,
+  "slot": "charm",
+  "tier": 3,
+  "stats": {
+    "maxHp": 240
+  },
+  "statsPct": {
+    "magAtk": 0.15
+  },
+  "components": [
+    "war_charm"
+  ]
+}

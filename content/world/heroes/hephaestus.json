@@ -28,9 +28,9 @@
     "molten_hammer"
   ],
   "defaultLoadout": {
-    "weapon": "war_axe",
-    "armour": "brigandine",
-    "boots": "iron_greaves",
-    "charm": "ward_charm"
+    "weapon": "bow_of_heracles",
+    "armour": "armour_of_achilles",
+    "boots": "greaves_of_achilles",
+    "charm": "sprig_of_moly"
   }
 }

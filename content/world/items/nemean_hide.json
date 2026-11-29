@@ -1,0 +1,15 @@
+{
+  "id": "nemean_hide",
+  "name": "Hide of the Nemean Lion",
+  "icon": "🦁",
+  "cost": 3250,
+  "slot": "armour",
+  "tier": 3,
+  "stats": {
+    "physRes": 48,
+    "magRes": 24
+  },
+  "components": [
+    "plate_mail"
+  ]
+}

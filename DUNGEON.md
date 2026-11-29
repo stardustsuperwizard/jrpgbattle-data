@@ -41,21 +41,20 @@ The endless floors past 25 grow on their own, from a step above Tartarus.
 
 ## Loot, the town and the enchanter
 
-- **Slots:** each hero wears one weapon, one armour, one pair of boots and one charm (`content/world/slots.json`, the engine's `gearSlots` 4); every item names its `slot` and its `tier` in it: 1 the Grove's, 2 the Labyrinth's, 3 to 5 the ladder above. Each slot's PvP pool is its tier 2 (jrpg-battle decision 0058; [ROSTER.md](ROSTER.md#pvp-gear)), so the ladder is PvE-only and the strongest campaign gear is never a free pick.
-- **The shop's gear comes by stretch** (`shop.items` as stock entries, jrpg-battle decision 0043). Each stretch brings a new tier on sale before its first floor, and what came in stays. Each item upgrades the one below it of its slot: buying it over that one costs the difference. The Labyrinth's tier is three sidegrades a slot (four for the weapon), the PvP pool, each built from the Grove's item; the Marsh's rung is built from whichever of them the hero wears.
+- **Slots:** each hero wears one weapon, one armour, one pair of boots and one charm (`content/world/slots.json`, the engine's `gearSlots` 4); every item names its `slot` and its `tier` in it (roster 0.32.0, after League of Legends' item ladder): **1 basic**, one a slot, the starting buys; **2 advanced**, three a slot (four weapons), each built from its slot's basic item; **3 legendary**, named items from the myths, four a slot (five weapons), each built from one advanced item; and **4 special**, rewards for tournaments and events, sold by no shop and dropped by no floor. Each slot's PvP pool is its legendary tier (jrpg-battle decision 0058; [ROSTER.md](ROSTER.md#pvp-gear)), so the shop's best is what PvP is played with, and the special tier waits for a mode that offers it.
+- **The shop's gear comes by stretch** (`shop.items` as stock entries, jrpg-battle decision 0043). Each stretch brings its items on sale before its first floor, and what came in stays. Each item is built from one below it in its slot: buying it over that one costs the difference. Every item of a tier costs the same, on one power budget: 150 gold a basic item, 400 an advanced one, 3,250 a legendary one. A legendary is the dearest step on purpose: it is where a deep party's gold goes, as the old tiers 3 to 5 were (they cost 3,000 to the top).
 
-  | On sale from | Tier | Weapon (PHYS + MAG ATK) | Armour (PHYS / MAG RES) | Boots (SPD) | Charm (max HP) | Each |
-  |---|---|---|---|---|---|---|
-  | Floor 1 | Grove | 🗡️ Iron Dagger (+10) | 🦺 Leather Vest (+12) | 👟 Light Boots (+4) | 💗 Vigor Charm (+150) | 150 |
-  | Floor 6 | Labyrinth | ⚔️ War Blade (+25), 🪓 Battle Axe (+26% PHYS ATK), 🪄 Mage Staff (+21% MAG ATK), 🎯 Hunting Spear (ignores 50% of PHYS and MAG RES) | 🛡️ Plate Mail (+30), 👘 Mystic Robe (+15 PHYS / +30 MAG), 🥋 Brigandine (+30% both) | 🪽 Wind Boots (+10), 🥾 Iron Greaves (+15% HP, +12% both RES), 👢 War Boots (+10% both ATK) | ❤️ Giant Belt (+400), 🔥 War Charm (+15% both ATK), 🔰 Ward Charm (+36% both RES) | 400 |
-  | Floor 11 | Marsh | 🔱 Bronze Spear (+25, +4%) | 🥉 Bronze Cuirass (+30, +4%) | 🩴 Courier's Sandals (+11) | 🐍 Asclepian Amulet (+400, +4%) | 1,000 |
-  | Floor 16 | Underworld | 🌙 Adamant Harpe (+25, +7%) | 🏛️ Hoplite Panoply (+30, +7%) | 🕊️ Winged Sandals (+12) | 🟠 Amber of the Heliades (+400, +7%) | 1,800 |
-  | Floor 21 | Tartarus | ⚡ Cyclopean Blade (+25, +10%) | 💎 Adamant Mail (+30, +10%) | 🌬️ Sandals of Zephyrus (+13) | 🍯 Phial of Ambrosia (+400, +10%) | 3,000 |
+  | On sale from | Tier | Weapon | Armour | Boots | Charm |
+  |---|---|---|---|---|---|
+  | Floor 1 | Basic | 🗡️ Iron Dagger (+10 PHYS and MAG ATK) | 👕 Cloth Armour (+12 PHYS / +6 MAG RES) | 👟 Light Boots (+4 SPD) | 💗 Vigor Charm (+150 HP) |
+  | Floor 6 | Advanced | ⚔️ Steel Sword (+25 both ATK), 🪓 Battle Axe (+26% PHYS ATK), 🪄 Mage Staff (+21% MAG ATK), 🎯 Hunting Spear (50% PHYS and MAG pierce) | 🛡️ Plate Mail (+30 / +15), 👘 Mystic Robe (+15 / +30), 🥋 Brigandine (+30% both RES) | 🪽 Wind Boots (+10 SPD), 🥾 Iron Greaves (+15% HP, +12% both RES), 👢 War Boots (+10% both ATK) | ❤️ Giant Belt (+400 HP), 🔥 War Charm (+15% both ATK), 🔰 Ward Charm (+36% both RES) |
+  | Floor 11, the Marsh | Legendary | 🔱 Pelian Spear (+40 both ATK), 🪄 Staff of Circe (+34% MAG ATK) | 🦁 Hide of the Nemean Lion (+48 / +24), 👘 Robe of Medea (+24 / +48) | 🪽 Talaria (+16 SPD) | 🍎 Golden Apple (+640 HP) |
+  | Floor 16, the Underworld | Legendary | 🏹 Bow of Heracles (+26% PHYS ATK, +6 SPD), 🔥 Torch of Hecate (+21% MAG ATK, 30 MAG pierce) | 🛡️ Armour of Achilles (+48% both RES) | 🩴 Sandals of Hermes' Herald (+10 SPD, +240 HP), 👢 Winged Boots of Daedalus (+10% both ATK, +6 SPD) | 🎗️ Girdle of Hippolyta (+15% PHYS ATK, +240 HP) |
+  | Floor 21, Tartarus | Legendary | 🌙 Harpe of Perseus (+26% PHYS ATK, 30 PHYS pierce) | 🐏 Golden Fleece (+25% both RES, +300 HP) | 🥾 Greaves of Achilles (+15% HP, +12% both RES, +6 SPD) | 📿 Necklace of Harmonia (+15% MAG ATK, +240 HP), 🌱 Sprig of Moly (+36% both RES, +240 HP) |
+  | Never | Special | | | | 🌿 Olympian Laurel (+10% both ATK, +320 HP) |
 
-  Armour's number is its physical resistance; it gives half as much magic resistance (and its percentage to both).
-
-  The upper tiers add little power for a lot of gold, on purpose: they are where a deep party's gold goes, and too much power there made the Descent trivial (below). Their weapons, armour and charms keep the Labyrinth tier's flat bonus and add a percentage of the hero's own stat (jrpg-battle decision 0045), so they keep pace as heroes level instead of fading; the boots stay flat, because a share of speed moves turn order more than any other stat.
-- **Loot:** cleared floors drop one item, and boss floors two more. The base item comes from the shop's tiers (the Labyrinth's sidegrades with it): the Grove tier from floor 1, then each stretch's tier and the one below it (the Grove and Labyrinth tiers from floor 6, the Labyrinth and Marsh tiers from floor 11, and so on to the Underworld and Tartarus tiers from floor 21). It drops as Common (no bonus), Magic (one) or Rare (two). The bonuses are ATK, DEF, max HP or SPD, and grow with depth. The stash holds 12 and sells at a quarter of an item's worth, so selling deep loot doesn't undo the gold sink.
+  Armour's first number is its physical resistance, its second its magic resistance. A legendary is an advanced item's job at about 1.6 times its power, or that job with a second one: the Pelian Spear is the Steel Sword's flat attack made bigger, the Bow of Heracles the Battle Axe's with speed. Legendaries have no passives yet (jrpg-battle#481); until they do, each is told apart by its stats. The deep stretches add legendaries rather than a higher tier, so a deep party's gold buys it choice, not a bigger number.
+- **Loot:** cleared floors drop one item, and boss floors two more. The base item comes from the shop's items: the basic tier from floor 1, the basic and advanced tiers from floor 6, then the advanced tier and every legendary on sale so far from floor 11 and 16, and only legendaries from floor 21. It drops as Common (no bonus), Magic (one) or Rare (two). The bonuses are ATK, DEF, max HP or SPD, and grow with depth. The stash holds 12 and sells at a quarter of an item's worth.
 - **The town:** the Exit, the Stash and the Shop from the start; the Enchanter after floor 10; Retire after floor 25.
 - **The enchanter:** an item may have up to four bonuses.
   - Adding one costs 60 gold and 60 more per bonus, and works 90% → 45% of the time, wiping every bonus up to 20%.
@@ -66,6 +65,14 @@ The endless floors past 25 grow on their own, from a step above Tartarus.
 The town, the enchanter, wipes and retiring started as jrpg-battle 0.7.0's own, the same as its content.
 
 ## The numbers
+
+**With the legendary ladder** (roster 0.32.0), on jrpg-battle 0.68.0, 20 campaigns a team, three waves a floor, at most 80 floors started, roster 0.31.0 → 0.32.0. Every team still clears the Descent every time, with fewer wipes. At 1,100 gold a legendary, the gold sink was gone: a cleared campaign ended with about 32,000 gold. At 3,000 it ended with about 8,500; at 3,250, the price shipped, the gold left at the end is back where the old ladder left it. The tables below are the old ladder's.
+
+| Team | Wipes a campaign, before → after | Gold at the end, before → after |
+|---|---|---|
+| Athena, Zeus, Apollo, Artemis | 0.0 → 0.0 | 5,411 → 5,750 |
+| Hephaestus, Poseidon, Aphrodite, Hermes | 1.5 → 0.1 | 4,100 → 5,039 |
+| Ares, Hades, Apollo, Zeus | 0.1 → 0.0 | 5,002 → 5,586 |
 
 The bot plays every turn and shops between floors, three waves a floor, at most 80 floors started per campaign. Measured with jrpg-battle 0.10.0's `simulate-campaign.js` and `simulate-run.js` on this repository's built content (below).
 
@@ -101,5 +108,5 @@ node scripts/simulate-run.js 200 --party athena,zeus,apollo,artemis
 
 ## Not yet (#18)
 
-- **Uniques with names from myth:** loot is a base item with rolled bonuses; the engine has no named uniques.
-- **Loot worn by the bot:** the bot sells every item it finds, so the numbers above measure deep loot's gold, not its power. A player who wears a Rare Cyclopean Blade is stronger than the bot ever is.
+- **Legendary passives:** the legendaries are named from myth, but are stats alone until items can carry passives (jrpg-battle#481). Loot is still a base item with rolled bonuses.
+- **Loot worn by the bot:** the bot sells every item it finds, so the numbers above measure deep loot's gold, not its power. A player who wears a Rare Staff of Circe is stronger than the bot ever is.
