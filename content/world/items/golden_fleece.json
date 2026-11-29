@@ -6,7 +6,7 @@
   "slot": "armour",
   "tier": 3,
   "stats": {
-    "maxHp": 300
+    "maxHp": 120
   },
   "statsPct": {
     "physRes": 0.25,

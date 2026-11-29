@@ -6,7 +6,7 @@
   "slot": "charm",
   "tier": 3,
   "stats": {
-    "maxHp": 640
+    "maxHp": 480
   },
   "components": [
     "giant_belt"
