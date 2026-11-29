@@ -4,18 +4,18 @@
   "type": "ultimate",
   "target": "all_enemies",
   "element": "earth",
-  "description": "Magic DMG to all enemies with a 30% chance to Freeze; heal all allies 15% Max HP. Persephone returns to the world above as the Maiden of Spring.",
+  "description": "Magic DMG to all enemies with a 40% chance to Freeze; heal all allies 15% Max HP. Persephone returns to the world above as the Maiden of Spring.",
   "effects": [
     {
       "type": "damage",
-      "mult": 2,
+      "mult": 2.3,
       "toughness": 20
     },
     {
       "type": "status",
       "status": "freeze",
       "duration": 1,
-      "chance": 0.3
+      "chance": 0.4
     },
     {
       "type": "heal",
