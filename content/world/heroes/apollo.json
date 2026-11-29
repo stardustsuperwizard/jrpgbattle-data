@@ -29,8 +29,8 @@
   ],
   "defaultLoadout": {
     "weapon": "pelian_spear",
-    "armour": "robe_of_medea",
-    "boots": "daedalus_boots",
-    "charm": "necklace_of_harmonia"
+    "armour": "golden_fleece",
+    "boots": "herald_sandals",
+    "charm": "golden_apple"
   }
 }

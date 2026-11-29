@@ -31,8 +31,8 @@
     "rout"
   ],
   "defaultLoadout": {
-    "weapon": "bow_of_heracles",
-    "armour": "armour_of_achilles",
+    "weapon": "harpe_of_perseus",
+    "armour": "nemean_hide",
     "boots": "greaves_of_achilles",
     "charm": "golden_apple"
   }
