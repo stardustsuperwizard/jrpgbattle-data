@@ -42,7 +42,7 @@ The endless floors past 25 grow on their own, from a step above Tartarus.
 ## Loot, the town and the enchanter
 
 - **Slots:** each hero wears one weapon, one armour, one pair of boots and one charm (`content/world/slots.json`, the engine's `gearSlots` 4); every item names its `slot` and its `tier` in it (roster 0.32.0, after League of Legends' item ladder): **1 basic**, one a slot, the starting buys; **2 advanced**, three a slot (four weapons), each built from its slot's basic item; **3 legendary**, named items from the myths, four a slot (five weapons), each built from one advanced item; and **4 special**, rewards for tournaments and events, sold by no shop and dropped by no floor. Each slot's PvP pool is its legendary tier (jrpg-battle decision 0058; [ROSTER.md](ROSTER.md#pvp-gear)), so the shop's best is what PvP is played with, and the special tier waits for a mode that offers it.
-- **The shop's gear comes by stretch** (`shop.items` as stock entries, jrpg-battle decision 0043). Each stretch brings its items on sale before its first floor, and what came in stays. Each item is built from one below it in its slot: buying it over that one costs the difference. Every item of a tier costs the same, on one power budget: 150 gold a basic item, 400 an advanced one, 1,100 a legendary one.
+- **The shop's gear comes by stretch** (`shop.items` as stock entries, jrpg-battle decision 0043). Each stretch brings its items on sale before its first floor, and what came in stays. Each item is built from one below it in its slot: buying it over that one costs the difference. Every item of a tier costs the same, on one power budget: 150 gold a basic item, 400 an advanced one, 3,250 a legendary one. A legendary is the dearest step on purpose: it is where a deep party's gold goes, as the old tiers 3 to 5 were (they cost 3,000 to the top).
 
   | On sale from | Tier | Weapon | Armour | Boots | Charm |
   |---|---|---|---|---|---|
@@ -66,13 +66,13 @@ The town, the enchanter, wipes and retiring started as jrpg-battle 0.7.0's own, 
 
 ## The numbers
 
-**With the legendary ladder** (roster 0.32.0), on jrpg-battle 0.68.0, 20 campaigns a team, three waves a floor, at most 80 floors started, roster 0.31.0 → 0.32.0. Every team still clears the Descent every time, with fewer wipes, but **the gold sink is gone**: the dearest item is now 1,100 gold, not 3,000, so a cleared campaign ends with six times the gold. The tables below are the old ladder's.
+**With the legendary ladder** (roster 0.32.0), on jrpg-battle 0.68.0, 20 campaigns a team, three waves a floor, at most 80 floors started, roster 0.31.0 → 0.32.0. Every team still clears the Descent every time, with fewer wipes. At 1,100 gold a legendary, the gold sink was gone: a cleared campaign ended with about 32,000 gold. At 3,000 it ended with about 8,500; at 3,250, the price shipped, the gold left at the end is back where the old ladder left it. The tables below are the old ladder's.
 
 | Team | Wipes a campaign, before → after | Gold at the end, before → after |
 |---|---|---|
-| Athena, Zeus, Apollo, Artemis | 0.0 → 0.0 | 5,411 → 32,829 |
-| Hephaestus, Poseidon, Aphrodite, Hermes | 1.5 → 0.1 | 4,100 → 31,646 |
-| Ares, Hades, Apollo, Zeus | 0.1 → 0.0 | 5,002 → 32,694 |
+| Athena, Zeus, Apollo, Artemis | 0.0 → 0.0 | 5,411 → 5,750 |
+| Hephaestus, Poseidon, Aphrodite, Hermes | 1.5 → 0.1 | 4,100 → 5,039 |
+| Ares, Hades, Apollo, Zeus | 0.1 → 0.0 | 5,002 → 5,586 |
 
 The bot plays every turn and shops between floors, three waves a floor, at most 80 floors started per campaign. Measured with jrpg-battle 0.10.0's `simulate-campaign.js` and `simulate-run.js` on this repository's built content (below).
 

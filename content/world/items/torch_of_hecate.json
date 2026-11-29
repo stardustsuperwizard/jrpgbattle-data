@@ -2,7 +2,7 @@
   "id": "torch_of_hecate",
   "name": "Torch of Hecate",
   "icon": "🔥",
-  "cost": 1100,
+  "cost": 3250,
   "slot": "weapon",
   "tier": 3,
   "stats": {
