@@ -12,7 +12,7 @@ Every champion has its own speed, different from each other and from the core he
 |---|---|---|---|---|---|---|---|---|---|
 | 🪽 Hermes | Support | Messenger | Physical | 124 | 980 | 135 | 101 | 75 | 55 |
 | 🏆 Nike | Support | Winged Victory | Physical | 122 | 1000 | 125 | 94 | 71 | 53 |
-| 🏹 Artemis | Striker | Huntress | Physical | 116 | 1000 | 155 | 116 | 75 | 55 |
+| 🏹 Artemis | Striker | Huntress | Physical | 116 | 1100 | 155 | 116 | 75 | 55 |
 | 🍇 Dionysus | Controller | Reveller | Physical | 112 | 1150 | 150 | 113 | 81 | 60 |
 | ☀️ Apollo | Support | Sun Healer | Magic | 110 | 1100 | 83 | 110 | 68 | 92 |
 | 🗡️ Ares | Striker | War God | Physical | 108 | 1400 | 140 | 105 | 109 | 81 |
@@ -65,14 +65,14 @@ Roster 0.24.0 settles the roles on four classes, after the four roles of 4th-edi
 
 ## The kits (roster 0.24.0)
 
-Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its own, with the new statuses and penetration, instead of the same few statuses at bigger sizes. Hermes stays a Support, with a support kit of his own: tempo for his team. Roster 0.26.0 reworked the sixteenth, Hades, into a Controller who summoned Shades (jrpg-battle 0.60.0, its decision 0101). Roster 0.30.0 takes summoning out of the roster: summons crowd a small screen. Hades returns to Striker, the dead's king who finishes what his burns start, so he and Persephone can share a team without sharing a class; Aphrodite moves from Support to Controller, the enchantress who confuses and slows; and Nike from Striker to Support, victory for her whole team. Roster 0.30.1 gives Aphrodite a little back, having fallen below the band in loadouts: Charm's Confuse chance 25% → 35%, Born of the Foam's heal 15% → 25%. The sixteen still divide four to a class. Moving class moves the main attack to that class's level: Aphrodite's MAG ATK from 110 to 140 (a Controller's, beside Poseidon's 145), Nike's PHYS ATK from 150 to 125 (a Support's, beside Hermes's 135), each off attack three quarters of it, and Nike's critical chance goes.
+Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its own, with the new statuses and penetration, instead of the same few statuses at bigger sizes. Hermes stays a Support, with a support kit of his own: tempo for his team. Roster 0.26.0 reworked the sixteenth, Hades, into a Controller who summoned Shades (jrpg-battle 0.60.0, its decision 0101). Roster 0.30.0 takes summoning out of the roster: summons crowd a small screen. Hades returns to Striker, the dead's king who finishes what his burns start, so he and Persephone can share a team without sharing a class; Aphrodite moves from Support to Controller, the enchantress who confuses and slows; and Nike from Striker to Support, victory for her whole team. Roster 0.30.1 gives Aphrodite a little back, having fallen below the band in loadouts: Charm's Confuse chance 25% → 35%, Born of the Foam's heal 15% → 25%. Roster 0.31.0 lifts the four gods still below the band in loadouts (jrpgbattle-balance's numbers on 0.30.1: Poseidon 27%, Artemis 35%, Persephone 36%, Dionysus 37%): Poseidon's Tidal Wave hits harder and Slows 60%, his Earthshaker hits harder and always Sunders; Artemis has 1,100 HP and a heavier Silver Arrow; Persephone's Winter's Descent hits harder and Freezes 45%, her Spring's Return 40%; Dionysus's Thyrsus Strike Bleeds 50%, and his Maenad Frenzy and Bacchic Revel hit harder. The sixteen still divide four to a class. Moving class moves the main attack to that class's level: Aphrodite's MAG ATK from 110 to 140 (a Controller's, beside Poseidon's 145), Nike's PHYS ATK from 150 to 125 (a Support's, beside Hermes's 135), each off attack three quarters of it, and Nike's critical chance goes.
 
 | God | Its job | Basic | Skill | Ultimate |
 |---|---|---|---|---|
 | 🪽 Hermes | Tempo: SP, speed, and a way past the Guardians | Caduceus Tap: single, 2 SP | Winged Sandals: heavy single, Haste all 2 turns | Psychopomp: all, strip Shield and Taunt |
 | 🏆 Nike | SP battery and the team's attack | Winged Javelin: single, 2 SP | Swift Victory: single, ATK Up all 2 turns | Laurel of Victory: heal all 15%, Haste all 2 turns |
 | 🏹 Artemis | The hunter | Moonlit Shot: single, ignores 30% PHYS RES | Silver Arrow: heavy single, Exposed 2 turns | The Hunt: massive single, ignores 50% PHYS RES |
-| 🍇 Dionysus | Madness | Thyrsus Strike: single, 35% Bleed | Maenad Frenzy: single, 60% Confuse 2 turns | Bacchic Revel: all + Bleed, Weaken 2 turns |
+| 🍇 Dionysus | Madness | Thyrsus Strike: single, 50% Bleed | Maenad Frenzy: heavy single, 60% Confuse 2 turns | Bacchic Revel: all + Bleed, Weaken 2 turns |
 | ☀️ Apollo | The cleanser | Sunbeam: single, 30% Burn | Healing Light: heal one 30% + 120, cleanse | Chariot of the Sun: all + Burn, heal all 20%, cleanse all |
 | 🗡️ Ares | The bruiser who punches through | Spear Thrust: single, ignores 10 PHYS RES | Bloodlust: heavy single, ignores 20 PHYS RES, Taunt 2 turns | Rout: heavy blast, Exposed 2 turns |
 | 🌹 Aphrodite | Enchantment: foes who strike their own and linger | Charm: single, 35% Confuse 1 turn | Girdle of Desire: blast, Slow 2 turns | Born of the Foam: all, 50% Confuse 2 turns, heal all 25% |
@@ -81,8 +81,8 @@ Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its ow
 | 👑 Hera | Raise and ward | Royal Sceptre: single, Taunt 1 turn | Queen’s Ward: shield all, heal all 5% | Peacock’s Gaze: all + RES Down, revive the fallen at 20% |
 | 🦉 Athena | Damage reduction, and a strategist's strike | Spear of Wisdom: single, ignores 30% PHYS RES | Aegis: Guard all 2 turns, a light shield, Taunt | Owl’s Gambit: heavy single, high Toughness damage, RES Down 2 turns |
 | 💀 Hades | The magic finisher | Soul Lash: single, 30% Curse 2 turns | Grasp of the Dead: heavy single, ignores 20% MAG RES, Burn 2 turns | Realm of the Dead: all + 3-turn Burn, Curse 2 turns |
-| 🔱 Poseidon | The tides | Trident Jab: single, ignores 15% MAG RES | Tidal Wave: all, 40% Slow 2 turns | Earthshaker: heavy all, 50% Sunder 2 turns |
-| 🌸 Persephone | The seasons | Frost Bloom: single · in spring, Blossom | Winter’s Descent: blast, 35% Freeze · in spring, First Flowers: heal one 20% + 60, all 8% | Spring’s Return: all, 30% Freeze, heal all 15%, to spring · in spring, Pomegranate Seed: all + RES Down, back below |
+| 🔱 Poseidon | The tides | Trident Jab: single, ignores 15% MAG RES | Tidal Wave: all, 60% Slow 2 turns | Earthshaker: heavy all, Sunder 2 turns |
+| 🌸 Persephone | The seasons | Frost Bloom: single · in spring, Blossom | Winter’s Descent: blast, 45% Freeze · in spring, First Flowers: heal one 20% + 60, all 8% | Spring’s Return: all, 40% Freeze, heal all 15%, to spring · in spring, Pomegranate Seed: all + RES Down, back below |
 | 🔥 Hestia | The hearth | Hearth Ember: single, heal self 3% | Sacred Flame: shield all, cleanse all, Taunt 1 turn, Retaliate 1 turn | Eternal Flame: all + Burn, heal all 10% |
 | 🔨 Hephaestus | The armour breaker | Hammer Blow: single, 30% Sunder | Forge Armor: heavy shield all | Molten Hammer: massive single, ignores 40 PHYS RES, Sunder, Burn |
 

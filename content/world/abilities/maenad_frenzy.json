@@ -3,11 +3,11 @@
   "name": "Maenad Frenzy",
   "type": "skill",
   "target": "enemy",
-  "description": "Physical DMG to one enemy with a 60% chance to Confuse it for 2 turns.",
+  "description": "Heavy Physical DMG to one enemy with a 60% chance to Confuse it for 2 turns.",
   "effects": [
     {
       "type": "damage",
-      "mult": 1.4,
+      "mult": 2.2,
       "toughness": 20
     },
     {

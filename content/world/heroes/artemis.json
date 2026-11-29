@@ -7,7 +7,7 @@
   "sprite": "🏹",
   "reach": "ranged",
   "damageType": "physical",
-  "maxHp": 1000,
+  "maxHp": 1100,
   "physAtk": 155,
   "magAtk": 116,
   "physRes": 75,
@@ -17,7 +17,7 @@
   "critDmg": 0.8,
   "maxEnergy": 120,
   "growth": {
-    "maxHp": 80,
+    "maxHp": 88,
     "physAtk": 14,
     "magAtk": 11,
     "physRes": 6,
