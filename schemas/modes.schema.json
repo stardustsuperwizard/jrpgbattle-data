@@ -82,6 +82,16 @@
           "type": "boolean",
           "description": "Its picks choose a loadout (the loadouts block)."
         },
+        "loadoutTiers": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "description": "The item tiers every pooled slot offers its picks in place of the slot's own pool (decision 0107); with loadouts only."
+        },
         "campaign": {
           "type": "boolean",
           "description": "It is a campaign's floors (the campaign block); one mode at most."
