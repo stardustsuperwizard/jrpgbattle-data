@@ -42,7 +42,7 @@ The endless floors past 25 grow on their own, from a step above Tartarus.
 ## Loot, the town and the enchanter
 
 - **Slots:** each hero wears one weapon, one armour, one pair of boots and one charm (`content/world/slots.json`, the engine's `gearSlots` 4); every item names its `slot` and its `tier` in it: 1 the Grove's, 2 the Labyrinth's, 3 to 5 the ladder above. Each slot's PvP pool is its tier 2 (jrpg-battle decision 0058; [ROSTER.md](ROSTER.md#pvp-gear)), so the ladder is PvE-only and the strongest campaign gear is never a free pick.
-- **The shop's gear comes by stretch** (`shop.items` as stock entries, jrpg-battle decision 0043). Each stretch brings a new tier on sale before its first floor, and what came in stays. Each item upgrades the one below it of its slot: buying it over that one costs the difference. The Labyrinth's tier is three sidegrades a slot, the PvP pool, each built from the Grove's item; the Marsh's rung is built from whichever of the three the hero wears.
+- **The shop's gear comes by stretch** (`shop.items` as stock entries, jrpg-battle decision 0043). Each stretch brings a new tier on sale before its first floor, and what came in stays. Each item upgrades the one below it of its slot: buying it over that one costs the difference. The Labyrinth's tier is three sidegrades a slot (four for the weapon), the PvP pool, each built from the Grove's item; the Marsh's rung is built from whichever of them the hero wears.
 
   | On sale from | Tier | Weapon (PHYS + MAG ATK) | Armour (PHYS / MAG RES) | Boots (SPD) | Charm (max HP) | Each |
   |---|---|---|---|---|---|---|
