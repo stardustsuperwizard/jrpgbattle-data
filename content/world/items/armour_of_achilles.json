@@ -1,0 +1,16 @@
+{
+  "id": "armour_of_achilles",
+  "name": "Armour of Achilles",
+  "icon": "🛡️",
+  "cost": 1100,
+  "slot": "armour",
+  "tier": 3,
+  "stats": {},
+  "statsPct": {
+    "physRes": 0.48,
+    "magRes": 0.48
+  },
+  "components": [
+    "brigandine"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "staff_of_circe",
+  "name": "Staff of Circe",
+  "icon": "🪄",
+  "cost": 1100,
+  "slot": "weapon",
+  "tier": 3,
+  "stats": {},
+  "statsPct": {
+    "magAtk": 0.34
+  },
+  "components": [
+    "mage_staff"
+  ]
+}

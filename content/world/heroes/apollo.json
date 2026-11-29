@@ -28,9 +28,9 @@
     "chariot_of_the_sun"
   ],
   "defaultLoadout": {
-    "weapon": "war_blade",
-    "armour": "mystic_robe",
-    "boots": "war_boots",
-    "charm": "war_charm"
+    "weapon": "pelian_spear",
+    "armour": "robe_of_medea",
+    "boots": "daedalus_boots",
+    "charm": "necklace_of_harmonia"
   }
 }

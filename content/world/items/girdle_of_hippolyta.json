@@ -1,0 +1,17 @@
+{
+  "id": "girdle_of_hippolyta",
+  "name": "Girdle of Hippolyta",
+  "icon": "🎗️",
+  "cost": 1100,
+  "slot": "charm",
+  "tier": 3,
+  "stats": {
+    "maxHp": 240
+  },
+  "statsPct": {
+    "physAtk": 0.15
+  },
+  "components": [
+    "giant_belt"
+  ]
+}

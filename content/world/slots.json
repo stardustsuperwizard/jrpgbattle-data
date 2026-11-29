@@ -4,7 +4,7 @@
     "name": "Weapon",
     "pool": {
       "tiers": [
-        2
+        3
       ]
     }
   },
@@ -13,7 +13,7 @@
     "name": "Armour",
     "pool": {
       "tiers": [
-        2
+        3
       ]
     }
   },
@@ -22,7 +22,7 @@
     "name": "Boots",
     "pool": {
       "tiers": [
-        2
+        3
       ]
     }
   },
@@ -31,7 +31,7 @@
     "name": "Charm",
     "pool": {
       "tiers": [
-        2
+        3
       ]
     }
   }

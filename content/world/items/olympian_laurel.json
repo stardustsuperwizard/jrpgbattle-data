@@ -1,0 +1,15 @@
+{
+  "id": "olympian_laurel",
+  "name": "Olympian Laurel",
+  "icon": "🌿",
+  "cost": 1100,
+  "slot": "charm",
+  "tier": 4,
+  "stats": {
+    "maxHp": 320
+  },
+  "statsPct": {
+    "physAtk": 0.1,
+    "magAtk": 0.1
+  }
+}

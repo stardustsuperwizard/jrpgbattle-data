@@ -28,9 +28,9 @@
     "earthshaker"
   ],
   "defaultLoadout": {
-    "weapon": "mage_staff",
-    "armour": "mystic_robe",
-    "boots": "war_boots",
-    "charm": "war_charm"
+    "weapon": "staff_of_circe",
+    "armour": "robe_of_medea",
+    "boots": "daedalus_boots",
+    "charm": "necklace_of_harmonia"
   }
 }

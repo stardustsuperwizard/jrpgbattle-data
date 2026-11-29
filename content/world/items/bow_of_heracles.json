@@ -1,0 +1,17 @@
+{
+  "id": "bow_of_heracles",
+  "name": "Bow of Heracles",
+  "icon": "🏹",
+  "cost": 1100,
+  "slot": "weapon",
+  "tier": 3,
+  "stats": {
+    "spd": 6
+  },
+  "statsPct": {
+    "physAtk": 0.26
+  },
+  "components": [
+    "war_axe"
+  ]
+}

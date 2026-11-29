@@ -31,9 +31,9 @@
     "rout"
   ],
   "defaultLoadout": {
-    "weapon": "war_axe",
-    "armour": "brigandine",
-    "boots": "iron_greaves",
-    "charm": "giant_belt"
+    "weapon": "bow_of_heracles",
+    "armour": "armour_of_achilles",
+    "boots": "greaves_of_achilles",
+    "charm": "golden_apple"
   }
 }

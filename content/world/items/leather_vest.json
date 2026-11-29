@@ -1,7 +1,7 @@
 {
   "id": "leather_vest",
-  "name": "Leather Vest",
-  "icon": "🦺",
+  "name": "Cloth Armour",
+  "icon": "👕",
   "cost": 150,
   "slot": "armour",
   "tier": 1,

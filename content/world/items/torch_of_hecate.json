@@ -1,0 +1,17 @@
+{
+  "id": "torch_of_hecate",
+  "name": "Torch of Hecate",
+  "icon": "🔥",
+  "cost": 1100,
+  "slot": "weapon",
+  "tier": 3,
+  "stats": {
+    "magPierce": 30
+  },
+  "statsPct": {
+    "magAtk": 0.21
+  },
+  "components": [
+    "mage_staff"
+  ]
+}

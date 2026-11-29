@@ -253,28 +253,33 @@
       {
         "from": 11,
         "items": [
-          "asclepian_amulet",
-          "bronze_spear",
-          "bronze_cuirass",
-          "courier_sandals"
+          "golden_apple",
+          "pelian_spear",
+          "staff_of_circe",
+          "nemean_hide",
+          "robe_of_medea",
+          "talaria"
         ]
       },
       {
         "from": 16,
         "items": [
-          "heliades_amber",
-          "adamant_harpe",
-          "hoplite_panoply",
-          "winged_sandals"
+          "girdle_of_hippolyta",
+          "bow_of_heracles",
+          "torch_of_hecate",
+          "armour_of_achilles",
+          "herald_sandals",
+          "daedalus_boots"
         ]
       },
       {
         "from": 21,
         "items": [
-          "ambrosia_phial",
-          "cyclopean_blade",
-          "adamant_mail",
-          "zephyr_sandals"
+          "necklace_of_harmonia",
+          "sprig_of_moly",
+          "harpe_of_perseus",
+          "golden_fleece",
+          "greaves_of_achilles"
         ]
       }
     ],
@@ -318,6 +323,7 @@
             "war_blade",
             "war_axe",
             "mage_staff",
+            "hunting_spear",
             "plate_mail",
             "mystic_robe",
             "brigandine",
@@ -335,42 +341,71 @@
             "war_blade",
             "war_axe",
             "mage_staff",
+            "hunting_spear",
             "plate_mail",
             "mystic_robe",
             "brigandine",
             "wind_boots",
             "iron_greaves",
             "war_boots",
-            "asclepian_amulet",
-            "bronze_spear",
-            "bronze_cuirass",
-            "courier_sandals"
+            "golden_apple",
+            "pelian_spear",
+            "staff_of_circe",
+            "nemean_hide",
+            "robe_of_medea",
+            "talaria"
           ]
         },
         {
           "from": 16,
           "items": [
-            "asclepian_amulet",
-            "bronze_spear",
-            "bronze_cuirass",
-            "courier_sandals",
-            "heliades_amber",
-            "adamant_harpe",
-            "hoplite_panoply",
-            "winged_sandals"
+            "giant_belt",
+            "war_charm",
+            "ward_charm",
+            "war_blade",
+            "war_axe",
+            "mage_staff",
+            "hunting_spear",
+            "plate_mail",
+            "mystic_robe",
+            "brigandine",
+            "wind_boots",
+            "iron_greaves",
+            "war_boots",
+            "golden_apple",
+            "pelian_spear",
+            "staff_of_circe",
+            "nemean_hide",
+            "robe_of_medea",
+            "talaria",
+            "girdle_of_hippolyta",
+            "bow_of_heracles",
+            "torch_of_hecate",
+            "armour_of_achilles",
+            "herald_sandals",
+            "daedalus_boots"
           ]
         },
         {
           "from": 21,
           "items": [
-            "heliades_amber",
-            "adamant_harpe",
-            "hoplite_panoply",
-            "winged_sandals",
-            "ambrosia_phial",
-            "cyclopean_blade",
-            "adamant_mail",
-            "zephyr_sandals"
+            "golden_apple",
+            "pelian_spear",
+            "staff_of_circe",
+            "nemean_hide",
+            "robe_of_medea",
+            "talaria",
+            "girdle_of_hippolyta",
+            "bow_of_heracles",
+            "torch_of_hecate",
+            "armour_of_achilles",
+            "herald_sandals",
+            "daedalus_boots",
+            "necklace_of_harmonia",
+            "sprig_of_moly",
+            "harpe_of_perseus",
+            "golden_fleece",
+            "greaves_of_achilles"
           ]
         }
       ]

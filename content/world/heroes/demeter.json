@@ -28,9 +28,9 @@
     "barren_earth"
   ],
   "defaultLoadout": {
-    "weapon": "war_blade",
-    "armour": "mystic_robe",
-    "boots": "wind_boots",
-    "charm": "war_charm"
+    "weapon": "pelian_spear",
+    "armour": "robe_of_medea",
+    "boots": "talaria",
+    "charm": "necklace_of_harmonia"
   }
 }

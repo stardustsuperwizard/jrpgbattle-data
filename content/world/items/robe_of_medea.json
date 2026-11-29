@@ -1,0 +1,15 @@
+{
+  "id": "robe_of_medea",
+  "name": "Robe of Medea",
+  "icon": "👘",
+  "cost": 1100,
+  "slot": "armour",
+  "tier": 3,
+  "stats": {
+    "physRes": 24,
+    "magRes": 48
+  },
+  "components": [
+    "mystic_robe"
+  ]
+}

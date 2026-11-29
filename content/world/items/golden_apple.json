@@ -1,0 +1,14 @@
+{
+  "id": "golden_apple",
+  "name": "Golden Apple",
+  "icon": "🍎",
+  "cost": 1100,
+  "slot": "charm",
+  "tier": 3,
+  "stats": {
+    "maxHp": 640
+  },
+  "components": [
+    "giant_belt"
+  ]
+}

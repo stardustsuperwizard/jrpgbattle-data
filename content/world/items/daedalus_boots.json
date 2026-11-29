@@ -1,0 +1,18 @@
+{
+  "id": "daedalus_boots",
+  "name": "Winged Boots of Daedalus",
+  "icon": "👢",
+  "cost": 1100,
+  "slot": "boots",
+  "tier": 3,
+  "stats": {
+    "spd": 6
+  },
+  "statsPct": {
+    "physAtk": 0.1,
+    "magAtk": 0.1
+  },
+  "components": [
+    "war_boots"
+  ]
+}

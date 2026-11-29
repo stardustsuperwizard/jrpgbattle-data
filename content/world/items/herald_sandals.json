@@ -1,0 +1,15 @@
+{
+  "id": "herald_sandals",
+  "name": "Sandals of Hermes' Herald",
+  "icon": "🩴",
+  "cost": 1100,
+  "slot": "boots",
+  "tier": 3,
+  "stats": {
+    "spd": 10,
+    "maxHp": 240
+  },
+  "components": [
+    "wind_boots"
+  ]
+}

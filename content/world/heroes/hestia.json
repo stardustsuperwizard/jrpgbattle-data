@@ -28,9 +28,9 @@
     "eternal_flame"
   ],
   "defaultLoadout": {
-    "weapon": "mage_staff",
-    "armour": "brigandine",
-    "boots": "wind_boots",
-    "charm": "ward_charm"
+    "weapon": "staff_of_circe",
+    "armour": "armour_of_achilles",
+    "boots": "talaria",
+    "charm": "sprig_of_moly"
   }
 }

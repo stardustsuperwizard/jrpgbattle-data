@@ -1,0 +1,14 @@
+{
+  "id": "talaria",
+  "name": "Talaria",
+  "icon": "🪽",
+  "cost": 1100,
+  "slot": "boots",
+  "tier": 3,
+  "stats": {
+    "spd": 16
+  },
+  "components": [
+    "wind_boots"
+  ]
+}
