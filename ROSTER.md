@@ -15,7 +15,7 @@ Every champion has its own speed, different from each other and from the core he
 | 🏹 Artemis | Striker | Huntress | Physical | 116 | 1100 | 155 | 116 | 75 | 55 |
 | 🍇 Dionysus | Controller | Reveller | Physical | 112 | 1150 | 150 | 113 | 81 | 60 |
 | ☀️ Apollo | Support | Sun Healer | Magic | 110 | 1100 | 83 | 110 | 68 | 92 |
-| 🗡️ Ares | Striker | War God | Physical | 108 | 1400 | 140 | 105 | 109 | 81 |
+| 🗡️ Ares | Striker | War God | Physical | 108 | 1600 | 155 | 116 | 109 | 81 |
 | 🌹 Aphrodite | Controller | Enchantress | Magic | 106 | 1100 | 105 | 140 | 64 | 86 |
 | ⚡ Zeus | Striker | Sky King | Magic | 104 | 1000 | 120 | 160 | 55 | 75 |
 | 🌾 Demeter | Support | Harvest Mother | Magic | 101 | 1150 | 79 | 105 | 68 | 92 |
@@ -65,7 +65,7 @@ Roster 0.24.0 settles the roles on four classes, after the four roles of 4th-edi
 
 ## The kits (roster 0.24.0)
 
-Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its own, with the new statuses and penetration, instead of the same few statuses at bigger sizes. Hermes stays a Support, with a support kit of his own: tempo for his team. Roster 0.26.0 reworked the sixteenth, Hades, into a Controller who summoned Shades (jrpg-battle 0.60.0, its decision 0101). Roster 0.30.0 takes summoning out of the roster: summons crowd a small screen. Hades returns to Striker, the dead's king who finishes what his burns start, so he and Persephone can share a team without sharing a class; Aphrodite moves from Support to Controller, the enchantress who confuses and slows; and Nike from Striker to Support, victory for her whole team. Roster 0.30.1 gives Aphrodite a little back, having fallen below the band in loadouts: Charm's Confuse chance 25% → 35%, Born of the Foam's heal 15% → 25%. Roster 0.31.0 lifts the four gods still below the band in loadouts (jrpgbattle-balance's numbers on 0.30.1: Poseidon 27%, Artemis 35%, Persephone 36%, Dionysus 37%): Poseidon's Tidal Wave hits harder and Slows 60%, his Earthshaker hits harder and always Sunders; Artemis has 1,100 HP and a heavier Silver Arrow; Persephone's Winter's Descent hits harder and Freezes 45%, her Spring's Return 40%; Dionysus's Thyrsus Strike Bleeds 50%, and his Maenad Frenzy and Bacchic Revel hit harder. The sixteen still divide four to a class. Moving class moves the main attack to that class's level: Aphrodite's MAG ATK from 110 to 140 (a Controller's, beside Poseidon's 145), Nike's PHYS ATK from 150 to 125 (a Support's, beside Hermes's 135), each off attack three quarters of it, and Nike's critical chance goes.
+Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its own, with the new statuses and penetration, instead of the same few statuses at bigger sizes. Hermes stays a Support, with a support kit of his own: tempo for his team. Roster 0.26.0 reworked the sixteenth, Hades, into a Controller who summoned Shades (jrpg-battle 0.60.0, its decision 0101). Roster 0.30.0 takes summoning out of the roster: summons crowd a small screen. Hades returns to Striker, the dead's king who finishes what his burns start, so he and Persephone can share a team without sharing a class; Aphrodite moves from Support to Controller, the enchantress who confuses and slows; and Nike from Striker to Support, victory for her whole team. Roster 0.30.1 gives Aphrodite a little back, having fallen below the band in loadouts: Charm's Confuse chance 25% → 35%, Born of the Foam's heal 15% → 25%. Roster 0.31.0 lifts the four gods still below the band in loadouts (jrpgbattle-balance's numbers on 0.30.1: Poseidon 27%, Artemis 35%, Persephone 36%, Dionysus 37%): Poseidon's Tidal Wave hits harder and Slows 60%, his Earthshaker hits harder and always Sunders; Artemis has 1,100 HP and a heavier Silver Arrow; Persephone's Winter's Descent hits harder and Freezes 45%, her Spring's Return 40%; Dionysus's Thyrsus Strike Bleeds 50%, and his Maenad Frenzy and Bacchic Revel hit harder. The sixteen still divide four to a class. Moving class moves the main attack to that class's level: Aphrodite's MAG ATK from 110 to 140 (a Controller's, beside Poseidon's 145), Nike's PHYS ATK from 150 to 125 (a Support's, beside Hermes's 135), each off attack three quarters of it, and Nike's critical chance goes. Roster 0.33.0, after the legendary pool (0.32.0) pushed seven gods out of the band in loadouts, brings them back: Ares has 1,600 HP and 155 PHYS ATK (116 MAG ATK), a heavier Bloodlust (×3.0, ignoring 30 PHYS RES) and Rout (×4.0); Zeus's Thunderbolt and King of Olympus hit harder (×2.3, ×2.9); Hephaestus's Forge Armor shields more (180, 2× his resistances) and his Molten Hammer hits harder (×4.0); Hestia's Sacred Flame shields more (90); Poseidon's Tidal Wave and Earthshaker hit harder (×1.45, ×2.5); and Demeter's Barren Earth heals all 15%, not 20%.
 
 | God | Its job | Basic | Skill | Ultimate |
 |---|---|---|---|---|
@@ -74,10 +74,10 @@ Roster 0.24.0 reworks 15 gods' three abilities so that each does a job of its ow
 | 🏹 Artemis | The hunter | Moonlit Shot: single, ignores 30% PHYS RES | Silver Arrow: heavy single, Exposed 2 turns | The Hunt: massive single, ignores 50% PHYS RES |
 | 🍇 Dionysus | Madness | Thyrsus Strike: single, 50% Bleed | Maenad Frenzy: heavy single, 60% Confuse 2 turns | Bacchic Revel: all + Bleed, Weaken 2 turns |
 | ☀️ Apollo | The cleanser | Sunbeam: single, 30% Burn | Healing Light: heal one 30% + 120, cleanse | Chariot of the Sun: all + Burn, heal all 20%, cleanse all |
-| 🗡️ Ares | The bruiser who punches through | Spear Thrust: single, ignores 10 PHYS RES | Bloodlust: heavy single, ignores 20 PHYS RES, Taunt 2 turns | Rout: heavy blast, Exposed 2 turns |
+| 🗡️ Ares | The bruiser who punches through | Spear Thrust: single, ignores 10 PHYS RES | Bloodlust: heavy single, ignores 30 PHYS RES, Taunt 2 turns | Rout: heavy blast, Exposed 2 turns |
 | 🌹 Aphrodite | Enchantment: foes who strike their own and linger | Charm: single, 35% Confuse 1 turn | Girdle of Desire: blast, Slow 2 turns | Born of the Foam: all, 50% Confuse 2 turns, heal all 25% |
 | ⚡ Zeus | The storm | Static Touch: single, 30% Shock | Thunderbolt: blast, ignores 15% MAG RES, 60% Shock | King of Olympus: heavy all, ignores 30% MAG RES, Shock |
-| 🌾 Demeter | Sustain | Golden Sickle: single, heal all 3% | Bountiful Harvest: heal one 30% + 100, Guard it 2 turns | Barren Earth: all, Weaken 2 turns, heal all 20% |
+| 🌾 Demeter | Sustain | Golden Sickle: single, heal all 3% | Bountiful Harvest: heal one 30% + 100, Guard it 2 turns | Barren Earth: all, Weaken 2 turns, heal all 15% |
 | 👑 Hera | Raise and ward | Royal Sceptre: single, Taunt 1 turn | Queen’s Ward: shield all, heal all 5% | Peacock’s Gaze: all + RES Down, revive the fallen at 20% |
 | 🦉 Athena | Damage reduction, and a strategist's strike | Spear of Wisdom: single, ignores 30% PHYS RES | Aegis: Guard all 2 turns, a light shield, Taunt | Owl’s Gambit: heavy single, high Toughness damage, RES Down 2 turns |
 | 💀 Hades | The magic finisher | Soul Lash: single, 30% Curse 2 turns | Grasp of the Dead: heavy single, ignores 20% MAG RES, Burn 2 turns | Realm of the Dead: all + 3-turn Burn, Curse 2 turns |
@@ -113,32 +113,32 @@ In PvP each god wears a **loadout**: one item in each slot, chosen from that slo
 | Slot | Legendaries |
 |---|---|
 | Weapon | 🔱 Pelian Spear: +40 PHYS and MAG ATK · 🏹 Bow of Heracles: +26% PHYS ATK, +6 SPD · 🌙 Harpe of Perseus: +26% PHYS ATK, 30 PHYS pierce · 🪄 Staff of Circe: +34% MAG ATK · 🔥 Torch of Hecate: +21% MAG ATK, 30 MAG pierce |
-| Armour | 🦁 Hide of the Nemean Lion: +48 PHYS, +24 MAG RES · 👘 Robe of Medea: +24 PHYS, +48 MAG RES · 🛡️ Armour of Achilles: +48% both RES · 🐏 Golden Fleece: +25% both RES, +300 HP |
+| Armour | 🦁 Hide of the Nemean Lion: +48 PHYS, +24 MAG RES · 👘 Robe of Medea: +24 PHYS, +48 MAG RES · 🛡️ Armour of Achilles: +48% both RES · 🐏 Golden Fleece: +25% both RES, +120 HP |
 | Boots | 🪽 Talaria: +16 SPD · 🩴 Sandals of Hermes' Herald: +10 SPD, +240 HP · 🥾 Greaves of Achilles: +15% HP, +12% both RES, +6 SPD · 👢 Winged Boots of Daedalus: +10% both ATK, +6 SPD |
-| Charm | 🍎 Golden Apple: +640 HP · 🎗️ Girdle of Hippolyta: +15% PHYS ATK, +240 HP · 📿 Necklace of Harmonia: +15% MAG ATK, +240 HP · 🌱 Sprig of Moly: +36% both RES, +240 HP |
+| Charm | 🍎 Golden Apple: +480 HP · 🎗️ Girdle of Hippolyta: +15% PHYS ATK, +240 HP · 📿 Necklace of Harmonia: +15% MAG ATK, +240 HP · 🌱 Sprig of Moly: +36% both RES, +240 HP |
 
 Flat bonuses favour a god with low stats, percentages one with high stats, and pierce is the counter-pick against a team in heavy armour; the pierce stacks with a skill's own penetration (jrpg-battle decision 0095), so Artemis's The Hunt (50%) and the Harpe go through 80% of a target's PHYS RES.
 
-**Each god's default loadout** leans into its kit, so a god is ready to play without anyone opening the loadout screen (`defaultLoadout`; the bot wears it too). Roster 0.32.0 gives each god the legendary its old advanced default builds into, a magic god's War Charm becoming the Necklace of Harmonia and a physical god's the Girdle of Hippolyta:
+**Each god's default loadout** leans into its kit, so a god is ready to play without anyone opening the loadout screen (`defaultLoadout`; the bot wears it too). Roster 0.32.0 gives each god the legendary its old advanced default builds into, a magic god's War Charm becoming the Necklace of Harmonia and a physical god's the Girdle of Hippolyta. Roster 0.33.0 moves seven gods' defaults (Artemis, Dionysus, Ares, Athena, Hades, Persephone and Hestia) to what the gear sweep and the roster report measured best for each, kept only where the god's number moved toward the middle of the band (jrpgbattle-balance's report on 0.33.0):
 
 | God | Weapon | Armour | Boots | Charm | Why |
 |---|---|---|---|---|---|
 | ⚡ Zeus | Staff of Circe | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A magic striker: all-in on magic damage |
 | 🔱 Poseidon | Staff of Circe | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A controller: magic, and attack for the tide |
-| 💀 Hades | Staff of Circe | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A magic striker: all-in on magic damage, his own pierce and Curse doing the rest |
-| 🏹 Artemis | Harpe of Perseus | Hide of the Nemean Lion | Talaria | Golden Apple | A hunter: the Harpe's pierce stacks with her own, and speed to strike first |
-| 🗡️ Ares | Bow of Heracles | Armour of Achilles | Greaves of Achilles | Golden Apple | A bruiser: damage on a body that takes the taunt |
-| 🦉 Athena | Bow of Heracles | Armour of Achilles | Greaves of Achilles | Golden Apple | A tank: her high resistances scale with percentages |
+| 💀 Hades | Staff of Circe | Golden Fleece | Talaria | Golden Apple | A magic striker who outlasts: the Staff's damage on a body that stays up for Realm of the Dead's burns |
+| 🏹 Artemis | Harpe of Perseus | Robe of Medea | Greaves of Achilles | Golden Apple | A hunter: the Harpe's pierce stacks with her own, on a body that survives the reply |
+| 🗡️ Ares | Harpe of Perseus | Hide of the Nemean Lion | Greaves of Achilles | Golden Apple | A bruiser: the Harpe's pierce on a body that takes the taunt |
+| 🦉 Athena | Harpe of Perseus | Armour of Achilles | Greaves of Achilles | Golden Apple | A tank who strikes: pierce for Owl's Gambit, percentages for her high resistances |
 | 🔨 Hephaestus | Bow of Heracles | Armour of Achilles | Greaves of Achilles | Sprig of Moly | The armour tank: resistance on resistance |
 | ☀️ Apollo | Pelian Spear | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A healer who hits: flat on his low attack, magic armour |
 | 🌹 Aphrodite | Staff of Circe | Robe of Medea | Talaria | Necklace of Harmonia | A controller who wants to confuse and slow them before they act |
 | 🪽 Hermes | Bow of Heracles | Hide of the Nemean Lion | Talaria | Girdle of Hippolyta | The fastest god, made faster, with damage to spend his SP on |
 | 👑 Hera | Bow of Heracles | Armour of Achilles | Greaves of Achilles | Sprig of Moly | A tank who raises the fallen: resistance on resistance |
-| 🔥 Hestia | Staff of Circe | Armour of Achilles | Talaria | Sprig of Moly | The magic tank: resistance, and speed to shield before the first blow |
-| 🍇 Dionysus | Bow of Heracles | Hide of the Nemean Lion | Talaria | Girdle of Hippolyta | A controller who wants to bleed and confuse them first |
+| 🔥 Hestia | Staff of Circe | Armour of Achilles | Greaves of Achilles | Sprig of Moly | The magic tank: resistance on resistance, and staying power |
+| 🍇 Dionysus | Harpe of Perseus | Golden Fleece | Sandals of Hermes' Herald | Girdle of Hippolyta | A controller who bleeds and confuses, with the HP to see it through |
 | 🏆 Nike | Pelian Spear | Hide of the Nemean Lion | Talaria | Golden Apple | A battery: speed to buff first, staying power to keep the SP flowing |
 | 🌾 Demeter | Pelian Spear | Robe of Medea | Talaria | Necklace of Harmonia | A healer who acts early and hits back: flat on her low attack |
-| 🌸 Persephone | Staff of Circe | Robe of Medea | Winged Boots of Daedalus | Necklace of Harmonia | A controller: all-in on magic damage |
+| 🌸 Persephone | Staff of Circe | Golden Fleece | Greaves of Achilles | Golden Apple | A controller: magic damage on a body that lasts to her Spring's Return |
 
 **Its numbers are in jrpgbattle-balance** (from 2026-11-26): the budget check of this pool (every option the best for some god, none for all), each god's win rates, speed and turn order, and the history of each balance pass, in its ROSTER.md. This file says who the gods are; that one what they score. The legendary pool is new in roster 0.32.0 and not yet measured there.
 

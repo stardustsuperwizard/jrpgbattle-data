@@ -4,7 +4,7 @@
   "type": "ultimate",
   "target": "all_enemies",
   "element": "earth",
-  "description": "Magic DMG to all enemies and Weaken them for 2 turns; heal all allies 20% Max HP.",
+  "description": "Magic DMG to all enemies and Weaken them for 2 turns; heal all allies 15% Max HP.",
   "effects": [
     {
       "type": "damage",
@@ -18,7 +18,7 @@
     },
     {
       "type": "heal",
-      "pctMaxHp": 0.2,
+      "pctMaxHp": 0.15,
       "on": "all_allies"
     }
   ]
