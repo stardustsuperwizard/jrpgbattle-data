@@ -3,7 +3,7 @@
 // checkout, so the release workflow can run it on its own.
 //   node scripts/build.mjs [outDir]           (default dist/)
 //
-// Sources, in content/world/: a world on jrpg-battle's jrpgbattle ruleset
+// Sources, in content/world/: a world on jrpg-battle's partytimeline ruleset
 // (its decision 0086: world.json names the ruleset, its world format and the
 // features the world enables), the files keyed by id broken out one file per
 // entry.
@@ -34,7 +34,7 @@ import { SCHEMA_DIR, keptSchemas } from './schemas.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const ID_RE = /^[a-z0-9][a-z0-9_]*$/;
 
-// The world files in the order the jrpgbattle ruleset lists them (its worldFiles),
+// The world files in the order the partytimeline ruleset lists them (its worldFiles),
 // and how each is kept here: `single` as one file; otherwise one file per
 // entry, `id` when an entry names its own id, `order` from the kind's
 // index.json or, for abilities, from the heroes that use them.

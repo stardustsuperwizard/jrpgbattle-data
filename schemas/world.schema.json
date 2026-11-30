@@ -1,14 +1,14 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "world.schema.json",
-  "title": "world/world.json, jrpgbattle world format 2026-11-26",
+  "title": "world/world.json, partytimeline world format 2026-11-26",
   "description": "A world's own description (decision 0086): the ruleset it plays, the date of that ruleset's world format its files are written in, and the ruleset's optional features it enables, each with its values. A world naming another ruleset or format is refused by name, and a server doesn't start on it.",
   "type": "object",
   "additionalProperties": false,
   "required": ["ruleset", "formatVersion", "features"],
   "properties": {
     "ruleset": {
-      "const": "jrpgbattle",
+      "const": "partytimeline",
       "description": "The id of the ruleset the world plays: the server imports src/rulesets/<id>/index.js."
     },
     "formatVersion": {

@@ -9,7 +9,7 @@ import { join } from 'node:path';
 import { API_VERSION, KINDS, build, buildContent, render } from '../scripts/build.mjs';
 
 const manifest = { name: 'Test', version: '1.0.0', licences: { data: 'UNLICENSED', lore: 'UNLICENSED' } };
-const world = { ruleset: 'jrpgbattle', formatVersion: '2026-11-17', features: { levels: { maxLevel: 25, xpLevelBase: 40, xpLevelStep: 20, xpKillerShare: 0.5 } } };
+const world = { ruleset: 'partytimeline', formatVersion: '2026-11-17', features: { levels: { maxLevel: 25, xpLevelBase: 40, xpLevelStep: 20, xpKillerShare: 0.5 } } };
 const hero = (id, abilities) => ({ id, name: id, abilities });
 const ability = (id) => ({ id, name: id, type: 'basic', target: 'enemy', effects: [] });
 const enemy = (id) => ({ id, name: id, skills: [] });
@@ -124,7 +124,7 @@ test('the build writes every drop-in world file and the static API', (t) => {
   assert.deepEqual(readdirSync(join(out, 'api')).sort(), ['.nojekyll', 'index.html', 'index.json', 'v1'], 'every other path is under its version');
   assert.match(readFileSync(join(out, 'api/index.html'), 'utf8'), /url: 'v1\/openapi\.json'/);
   assert.deepEqual(read('api/v1/index.json'), {
-    api: 'v1', name: 'Test', version: '1.0.0', ruleset: 'jrpgbattle', formatVersion: '2026-11-17',
+    api: 'v1', name: 'Test', version: '1.0.0', ruleset: 'partytimeline', formatVersion: '2026-11-17',
     heroes: ['zed', 'amy'], abilities: ['jab', 'kick', 'aim'], enemies: ['rat'], items: [],
     content: KINDS.map(({ name }) => `content/${name}.json`),
     openapi: 'openapi.json', schemas: 'schemas/',

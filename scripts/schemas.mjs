@@ -1,4 +1,4 @@
-// Copies the jrpgbattle world format's JSON Schemas from a jrpg-battle
+// Copies the partytimeline world format's JSON Schemas from a jrpg-battle
 // checkout into schemas/, which the build publishes with the API
 // (api/v1/schemas/) and its OpenAPI description refers to. The schemas are
 // the ruleset's (jrpg-battle decisions 0053, 0086); they are kept here so the
@@ -13,9 +13,9 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 export const SCHEMA_DIR = 'schemas';
 
 /** Where a jrpg-battle checkout keeps the ruleset's schemas. */
-export const ENGINE_SCHEMA_DIR = join('src', 'rulesets', 'jrpgbattle', 'schemas');
+export const ENGINE_SCHEMA_DIR = join('src', 'rulesets', 'partytimeline', 'schemas');
 
-/** The ruleset's schema files, by name: src/rulesets/jrpgbattle/schemas/*.schema.json in a checkout. */
+/** The ruleset's schema files, by name: src/rulesets/partytimeline/schemas/*.schema.json in a checkout. */
 export function engineSchemas(engine) {
   const dir = join(engine, ENGINE_SCHEMA_DIR);
   return Object.fromEntries(readdirSync(dir).filter((n) => n.endsWith('.schema.json')).sort().map((n) => [n, readFileSync(join(dir, n), 'utf8')]));

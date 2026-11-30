@@ -2,7 +2,7 @@
 
 Sixteen Greek gods built only from jrpg-battle's building blocks:
 - **Effects:** damage, heal, shield, status, cleanse, revive and form.
-- **Statuses:** the jrpgbattle ruleset's, which are its own and not this repository's (jrpg-battle decisions 0029, 0086). Burn, Shock and Bleed; Freeze and Confuse; ATK Up, RES Down, Taunt, Retaliate and Shield; and, from jrpg-battle 0.58.0 (its decision 0099), Sunder (PHYS RES −50%), Curse (MAG RES −50%), Weaken (both ATK −25%), Haste and Slow (SPD ±25%), Guard (damage taken −30%) and Exposed (damage taken +25%).
+- **Statuses:** the partytimeline ruleset's, which are its own and not this repository's (jrpg-battle decisions 0029, 0086). Burn, Shock and Bleed; Freeze and Confuse; ATK Up, RES Down, Taunt, Retaliate and Shield; and, from jrpg-battle 0.58.0 (its decision 0099), Sunder (PHYS RES −50%), Curse (MAG RES −50%), Weaken (both ATK −25%), Haste and Slow (SPD ±25%), Guard (damage taken −30%) and Exposed (damage taken +25%).
 - **Damage types:** physical and magic, each with its own attack and resistance (decisions 0055 and 0056).
 - **Penetration:** a hit may ignore flat points (`pen`) or a share (`pierce`) of its target's resistance (decision 0095).
 

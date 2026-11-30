@@ -1,6 +1,6 @@
 # The world
 
-The gods of Olympus and their world, as a **world** for the jrpg-battle engine's `jrpgbattle` ruleset (its decision 0086): the champions and their abilities, the monsters, the items, the practice waves, the modes, and what is in the dungeon and how its campaign works. How the game resolves is the ruleset's own rules (the engine's `src/rulesets/jrpgbattle/rules/`); this folder replaces the engine's `src/world/` whole when a site builds.
+The gods of Olympus and their world, as a **world** for the jrpg-battle engine's `partytimeline` ruleset (its decision 0086): the champions and their abilities, the monsters, the items, the practice waves, the modes, and what is in the dungeon and how its campaign works. How the game resolves is the ruleset's own rules (the engine's `src/rulesets/partytimeline/rules/`); this folder replaces the engine's `src/world/` whole when a site builds.
 
 The layout mirrors the engine's world folder, with the kinds keyed by id broken out one file per entry (see the repository README): `manifest.json`, `world.json`, `heroes/`, `abilities/`, `enemies/`, `items/`, `slots.json`, `waves.json`, `dungeon.json`, `campaign.json`, `modes.json` and `elements.json`.
 

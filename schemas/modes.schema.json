@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "modes.schema.json",
-  "title": "world/modes.json, jrpgbattle world format 2026-11-26",
-  "description": "The world's modes, by any id (decision 0083), each a setup naming the blocks it composes (pick, draft, loadouts, campaign), each of which jrpgbattle supports, where it runs, a plugin's wrapper and its teams. The world's own (decision 0086): its modes name its teams and levels.",
+  "title": "world/modes.json, partytimeline world format 2026-11-26",
+  "description": "The world's modes, by any id (decision 0083), each a setup naming the blocks it composes (pick, draft, loadouts, campaign), each of which partytimeline supports, where it runs, a plugin's wrapper and its teams. The world's own (decision 0086): its modes name its teams and levels.",
   "type": "object",
   "propertyNames": {
     "pattern": "^[a-z][a-z0-9-]{0,31}$"
@@ -72,7 +72,7 @@
             "pvpTimeLimit",
             "runTimeLimit"
           ],
-          "description": "The jrpgbattle rule holding the match's time limit on the battle clock."
+          "description": "The partytimeline rule holding the match's time limit on the battle clock."
         },
         "levels": {
           "type": "boolean",
