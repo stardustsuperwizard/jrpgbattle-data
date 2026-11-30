@@ -28,9 +28,9 @@
     "barren_earth"
   ],
   "defaultLoadout": {
-    "weapon": "bow_of_heracles",
-    "armour": "golden_fleece",
+    "weapon": "pelian_spear",
+    "armour": "robe_of_medea",
     "boots": "talaria",
-    "charm": "golden_apple"
+    "charm": "necklace_of_harmonia"
   }
 }

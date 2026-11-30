@@ -29,9 +29,9 @@
     "psychopomp"
   ],
   "defaultLoadout": {
-    "weapon": "harpe_of_perseus",
+    "weapon": "bow_of_heracles",
     "armour": "nemean_hide",
-    "boots": "daedalus_boots",
+    "boots": "talaria",
     "charm": "girdle_of_hippolyta"
   }
 }
