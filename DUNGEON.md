@@ -48,9 +48,9 @@ The endless floors past 25 grow on their own, from a step above Tartarus.
   |---|---|---|---|---|---|
   | Floor 1 | Basic | 🗡️ Iron Dagger (+10 PHYS and MAG ATK) | 👕 Cloth Armour (+12 PHYS / +6 MAG RES) | 👟 Light Boots (+4 SPD) | 💗 Vigor Charm (+150 HP) |
   | Floor 6 | Advanced | ⚔️ Steel Sword (+25 both ATK), 🪓 Battle Axe (+26% PHYS ATK), 🪄 Mage Staff (+21% MAG ATK), 🎯 Hunting Spear (50% PHYS and MAG pierce) | 🛡️ Plate Mail (+30 / +15), 👘 Mystic Robe (+15 / +30), 🥋 Brigandine (+30% both RES) | 🪽 Wind Boots (+10 SPD), 🥾 Iron Greaves (+15% HP, +12% both RES), 👢 War Boots (+10% both ATK) | ❤️ Giant Belt (+400 HP), 🔥 War Charm (+15% both ATK), 🔰 Ward Charm (+36% both RES) |
-  | Floor 11, the Marsh | Legendary | 🔱 Pelian Spear (+40 both ATK), 🪄 Staff of Circe (+34% MAG ATK) | 🦁 Hide of the Nemean Lion (+48 / +24), 👘 Robe of Medea (+24 / +48) | 🪽 Talaria (+16 SPD) | 🍎 Golden Apple (+640 HP) |
+  | Floor 11, the Marsh | Legendary | 🔱 Pelian Spear (+40 both ATK), 🪄 Staff of Circe (+34% MAG ATK) | 🦁 Hide of the Nemean Lion (+48 / +24), 👘 Robe of Medea (+24 / +48) | 🪽 Talaria (+16 SPD) | 🍎 Golden Apple (+480 HP) |
   | Floor 16, the Underworld | Legendary | 🏹 Bow of Heracles (+26% PHYS ATK, +6 SPD), 🔥 Torch of Hecate (+21% MAG ATK, 30 MAG pierce) | 🛡️ Armour of Achilles (+48% both RES) | 🩴 Sandals of Hermes' Herald (+10 SPD, +240 HP), 👢 Winged Boots of Daedalus (+10% both ATK, +6 SPD) | 🎗️ Girdle of Hippolyta (+15% PHYS ATK, +240 HP) |
-  | Floor 21, Tartarus | Legendary | 🌙 Harpe of Perseus (+26% PHYS ATK, 30 PHYS pierce) | 🐏 Golden Fleece (+25% both RES, +300 HP) | 🥾 Greaves of Achilles (+15% HP, +12% both RES, +6 SPD) | 📿 Necklace of Harmonia (+15% MAG ATK, +240 HP), 🌱 Sprig of Moly (+36% both RES, +240 HP) |
+  | Floor 21, Tartarus | Legendary | 🌙 Harpe of Perseus (+26% PHYS ATK, 30 PHYS pierce) | 🐏 Golden Fleece (+25% both RES, +120 HP) | 🥾 Greaves of Achilles (+15% HP, +12% both RES, +6 SPD) | 📿 Necklace of Harmonia (+15% MAG ATK, +240 HP), 🌱 Sprig of Moly (+36% both RES, +240 HP) |
   | Never | Special | | | | 🌿 Olympian Laurel (+10% both ATK, +320 HP) |
 
   Armour's first number is its physical resistance, its second its magic resistance. A legendary is an advanced item's job at about 1.6 times its power, or that job with a second one: the Pelian Spear is the Steel Sword's flat attack made bigger, the Bow of Heracles the Battle Axe's with speed. Legendaries have no passives yet (jrpg-battle#481); until they do, each is told apart by its stats. The deep stretches add legendaries rather than a higher tier, so a deep party's gold buys it choice, not a bigger number.
@@ -67,6 +67,8 @@ The town, the enchanter, wipes and retiring started as jrpg-battle 0.7.0's own, 
 ## The numbers
 
 **With the legendary ladder** (roster 0.32.0), on jrpg-battle 0.68.0, 20 campaigns a team, three waves a floor, at most 80 floors started, roster 0.31.0 → 0.32.0. Every team still clears the Descent every time, with fewer wipes. At 1,100 gold a legendary, the gold sink was gone: a cleared campaign ended with about 32,000 gold. At 3,000 it ended with about 8,500; at 3,250, the price shipped, the gold left at the end is back where the old ladder left it. The tables below are the old ladder's.
+
+**Roster 0.33.0** (less HP on the Golden Fleece and the Golden Apple, and the kit changes in ROSTER.md) leaves the campaign where 0.32.0 put it: every team clears the Descent, with 0.0, 0.2 and 0.1 wipes a campaign and 5,780, 5,186 and 5,659 gold at the end.
 
 | Team | Wipes a campaign, before → after | Gold at the end, before → after |
 |---|---|---|

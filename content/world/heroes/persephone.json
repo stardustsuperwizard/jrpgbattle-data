@@ -39,8 +39,8 @@
   },
   "defaultLoadout": {
     "weapon": "staff_of_circe",
-    "armour": "robe_of_medea",
-    "boots": "daedalus_boots",
-    "charm": "necklace_of_harmonia"
+    "armour": "golden_fleece",
+    "boots": "greaves_of_achilles",
+    "charm": "golden_apple"
   }
 }

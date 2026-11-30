@@ -7,9 +7,9 @@
   "effects": [
     {
       "type": "shield",
-      "flat": 100,
+      "flat": 180,
       "duration": 2,
-      "resRatio": 1.5
+      "resRatio": 2
     }
   ]
 }
