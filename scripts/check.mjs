@@ -6,7 +6,7 @@
 //
 // The sources in content/world/ build (scripts/build.mjs) into a jrpg-battle
 // world (its decision 0086), which a deployment drops over its src/world/
-// whole; the rules are the jrpgbattle ruleset's, which the world's
+// whole; the rules are the partytimeline ruleset's, which the world's
 // world.json names, with the features it enables. The check builds the
 // files, puts them where a deployment would and runs jrpg-battle's boundary
 // check, assembly and validation, so files that pass here are files the
