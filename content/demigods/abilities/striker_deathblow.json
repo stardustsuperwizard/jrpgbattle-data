@@ -7,7 +7,7 @@
   "effects": [
     {
       "type": "damage",
-      "mult": 8.5,
+      "mult": 9.5,
       "toughness": 30,
       "pierce": 50
     }

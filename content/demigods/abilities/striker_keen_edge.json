@@ -3,13 +3,13 @@
   "name": "Keen Edge",
   "type": "basic",
   "target": "enemy",
-  "description": "DMG to an enemy, ignoring 25% of its RES.",
+  "description": "DMG to an enemy, ignoring 30% of its RES.",
   "effects": [
     {
       "type": "damage",
-      "mult": 1,
+      "mult": 1.1,
       "toughness": 10,
-      "pierce": 25
+      "pierce": 30
     }
   ]
 }

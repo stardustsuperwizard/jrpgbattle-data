@@ -3,18 +3,18 @@
   "name": "Opening Cut",
   "type": "basic",
   "target": "enemy",
-  "description": "DMG to an enemy, with a 30% chance to leave it Exposed for 2 turns.",
+  "description": "DMG to an enemy, with a 40% chance to leave it Exposed for 2 turns.",
   "effects": [
     {
       "type": "damage",
-      "mult": 1,
+      "mult": 1.1,
       "toughness": 10
     },
     {
       "type": "status",
       "status": "exposed",
       "duration": 2,
-      "chance": 0.3
+      "chance": 0.4
     }
   ]
 }
