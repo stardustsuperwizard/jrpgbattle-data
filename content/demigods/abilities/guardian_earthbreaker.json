@@ -4,11 +4,11 @@
   "type": "ultimate",
   "target": "blast",
   "splash": 0.5,
-  "description": "Heavy DMG to an enemy and half to adjacent enemies, lowering their RES for 2 turns; the user draws attacks for 2 turns.",
+  "description": "Heavy DMG to an enemy and half to adjacent enemies, lowering their RES for 2 turns; the user draws attacks and takes 30% less DMG for 2 turns.",
   "effects": [
     {
       "type": "damage",
-      "mult": 4.4,
+      "mult": 5.0,
       "toughness": 40
     },
     {
@@ -19,6 +19,12 @@
     {
       "type": "status",
       "status": "taunt",
+      "duration": 2,
+      "on": "self"
+    },
+    {
+      "type": "status",
+      "status": "guard",
       "duration": 2,
       "on": "self"
     }

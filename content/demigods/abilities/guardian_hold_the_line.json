@@ -22,9 +22,9 @@
     },
     {
       "type": "shield",
-      "flat": 100,
+      "flat": 150,
       "duration": 2,
-      "resRatio": 1.0
+      "resRatio": 1.5
     }
   ]
 }

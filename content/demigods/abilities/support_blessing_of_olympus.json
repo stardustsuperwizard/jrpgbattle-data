@@ -3,7 +3,7 @@
   "name": "Blessing of Olympus",
   "type": "ultimate",
   "target": "all_enemies",
-  "description": "DMG to every enemy; hastes every ally for 2 turns, guards them for 1 and heals them 10% of their max HP.",
+  "description": "DMG to every enemy; hastes and guards every ally for 2 turns, and heals them 15% of their max HP.",
   "effects": [
     {
       "type": "damage",
@@ -19,12 +19,12 @@
     {
       "type": "status",
       "status": "guard",
-      "duration": 1,
+      "duration": 2,
       "on": "all_allies"
     },
     {
       "type": "heal",
-      "pctMaxHp": 0.1,
+      "pctMaxHp": 0.15,
       "on": "all_allies"
     }
   ]
