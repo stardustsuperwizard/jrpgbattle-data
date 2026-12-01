@@ -3,13 +3,13 @@
   "name": "Deathblow",
   "type": "ultimate",
   "target": "enemy",
-  "description": "Massive DMG to an enemy, ignoring 40% of its RES.",
+  "description": "Massive DMG to an enemy, ignoring 50% of its RES.",
   "effects": [
     {
       "type": "damage",
-      "mult": 6.0,
+      "mult": 7.5,
       "toughness": 30,
-      "pierce": 40
+      "pierce": 50
     }
   ]
 }

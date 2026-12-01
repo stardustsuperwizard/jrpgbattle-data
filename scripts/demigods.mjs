@@ -7,7 +7,7 @@
 //
 // They are not in the world yet: the engine can't field a player's own hero
 // until its decision on hero instances lands. Until then:
-//   node scripts/demigods.mjs [runs]
+//   node scripts/demigods.mjs [runs] [--class <id>]
 // checks the templates and abilities against a jrpg-battle checkout (its
 // schemas and validateConfig, with them laid over this world), then, given
 // runs, plays each template and kit in PvP in its class's god's place
@@ -124,7 +124,7 @@ export function demigodProblems({ classes, profiles, abilities }) {
 // each class, each near its class's middle.
 const PARTY = { guardian: 'hera', striker: 'zeus', controller: 'poseidon', support: 'apollo' };
 
-async function check(runs) {
+async function check(runs, only) {
   const ENGINE = resolve(process.env.JRPG_BATTLE ?? join(ROOT, '..', 'jrpg-battle'));
   const load = (path) => import(pathToFileURL(join(ENGINE, path)).href);
   const { assembleContent, buildConfig, validateConfig, createMatch } = await load('src/engine/content.js');
@@ -176,7 +176,7 @@ async function check(runs) {
     return (won + drawn / 2) / records.length;
   };
   console.log(`\nPvP, ${runs} seeded matches a cell: the demigod in its class's god's place in ${base.join(', ')}, against that party, no gear. 50% is the god's strength.`);
-  for (const [classId, god] of Object.entries(PARTY)) {
+  for (const [classId, god] of Object.entries(PARTY).filter(([id]) => !only || id === only)) {
     const cls = sources.classes[classId];
     const lineup = (id) => base.map((x) => (x === god ? id : x));
     console.log(`\n${cls.name}, in ${god}'s place`);
@@ -190,5 +190,8 @@ async function check(runs) {
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  await check(Number(process.argv[2] ?? 0));
+  const args = process.argv.slice(2);
+  const at = args.indexOf('--class');
+  const only = at >= 0 ? args.splice(at, 2)[1] : null;
+  await check(Number(args[0] ?? 0), only);
 }

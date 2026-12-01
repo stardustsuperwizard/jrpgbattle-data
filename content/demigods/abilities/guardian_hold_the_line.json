@@ -1,0 +1,30 @@
+{
+  "id": "guardian_hold_the_line",
+  "name": "Hold the Line",
+  "type": "skill",
+  "target": "self",
+  "description": "The user takes 30% less DMG, draws attacks and strikes back at every hit for 2 turns, behind a shield.",
+  "effects": [
+    {
+      "type": "status",
+      "status": "guard",
+      "duration": 2
+    },
+    {
+      "type": "status",
+      "status": "taunt",
+      "duration": 2
+    },
+    {
+      "type": "status",
+      "status": "retaliate",
+      "duration": 2
+    },
+    {
+      "type": "shield",
+      "flat": 100,
+      "duration": 2,
+      "resRatio": 1.0
+    }
+  ]
+}
