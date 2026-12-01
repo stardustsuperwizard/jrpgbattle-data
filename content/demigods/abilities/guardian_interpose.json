@@ -1,0 +1,26 @@
+{
+  "id": "guardian_interpose",
+  "name": "Interpose",
+  "type": "skill",
+  "target": "ally",
+  "description": "Guards an ally for 2 turns; the user draws attacks for 2 turns and strikes back at the next hit.",
+  "effects": [
+    {
+      "type": "status",
+      "status": "guard",
+      "duration": 2
+    },
+    {
+      "type": "status",
+      "status": "taunt",
+      "duration": 2,
+      "on": "self"
+    },
+    {
+      "type": "status",
+      "status": "retaliate",
+      "duration": 1,
+      "on": "self"
+    }
+  ]
+}

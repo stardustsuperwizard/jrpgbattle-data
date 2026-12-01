@@ -1,0 +1,23 @@
+{
+  "id": "support_blessing_of_olympus",
+  "name": "Blessing of Olympus",
+  "type": "ultimate",
+  "target": "all_allies",
+  "description": "Hastes and guards every ally for 2 turns, and heals them 10% of their max HP.",
+  "effects": [
+    {
+      "type": "status",
+      "status": "haste",
+      "duration": 2
+    },
+    {
+      "type": "status",
+      "status": "guard",
+      "duration": 2
+    },
+    {
+      "type": "heal",
+      "pctMaxHp": 0.1
+    }
+  ]
+}

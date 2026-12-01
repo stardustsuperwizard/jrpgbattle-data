@@ -1,0 +1,19 @@
+{
+  "id": "support_mending_strike",
+  "name": "Mending Strike",
+  "type": "basic",
+  "target": "enemy",
+  "description": "DMG to an enemy, and every ally heals 3% of its max HP.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 1,
+      "toughness": 10
+    },
+    {
+      "type": "heal",
+      "pctMaxHp": 0.03,
+      "on": "all_allies"
+    }
+  ]
+}

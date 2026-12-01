@@ -1,0 +1,20 @@
+{
+  "id": "guardian_challenge",
+  "name": "Challenge",
+  "type": "basic",
+  "target": "enemy",
+  "description": "DMG to an enemy, and draws attacks to the user for 1 turn.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 1,
+      "toughness": 10
+    },
+    {
+      "type": "status",
+      "status": "taunt",
+      "duration": 1,
+      "on": "self"
+    }
+  ]
+}

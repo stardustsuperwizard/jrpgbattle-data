@@ -59,3 +59,8 @@ jobs:
         run: npm run check
         env:
           JRPG_BATTLE: ${{ github.workspace }}/jrpg-battle
+
+      - name: Check the demigods load beside the gods
+        run: npm run demigods
+        env:
+          JRPG_BATTLE: ${{ github.workspace }}/jrpg-battle

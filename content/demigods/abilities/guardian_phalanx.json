@@ -1,0 +1,21 @@
+{
+  "id": "guardian_phalanx",
+  "name": "Phalanx",
+  "type": "skill",
+  "target": "all_allies",
+  "description": "Shields every ally for 2 turns, and draws attacks to the user for 1 turn.",
+  "effects": [
+    {
+      "type": "shield",
+      "flat": 80,
+      "duration": 2,
+      "resRatio": 0.8
+    },
+    {
+      "type": "status",
+      "status": "taunt",
+      "duration": 1,
+      "on": "self"
+    }
+  ]
+}

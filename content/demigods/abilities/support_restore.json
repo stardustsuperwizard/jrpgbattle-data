@@ -1,0 +1,17 @@
+{
+  "id": "support_restore",
+  "name": "Restore",
+  "type": "skill",
+  "target": "ally",
+  "description": "Heals an ally 30% of its max HP plus 100, and cleanses it.",
+  "effects": [
+    {
+      "type": "heal",
+      "pctMaxHp": 0.3,
+      "flat": 100
+    },
+    {
+      "type": "cleanse"
+    }
+  ]
+}

@@ -20,9 +20,11 @@ jrpgbattle's **world** for the [jrpg-battle](https://github.com/stardustsuperwiz
 | `content/world/modes.json` | The world's modes. JRPG Battle is a PvE game first, single player and co-op (from 0.34.0): Practice (`pve`) and the campaign's floors (`run`) play in the page, and PvP and Draft (`pvp`, `draft`) only online, as Friendly matches; there is no ranked play and no PvP against the bot. |
 | `content/world/elements.json` | The world's elements, as the engine's example world has them. |
 | `content/world/formations.json` | The formations a team may stand in (jrpg-battle decision 0103): each its lines of line-up slots, front to back, and the cover each line gives the units behind it. Two for a team of four, from roster 0.29.0: the Square (the default) and the Guarded Square, the Striker and the Controller swapped (ROSTER.md, "Formations"). |
+| `content/demigods/` | The demigods a player makes (class, Physical or Magica, starting profile): the classes and their kits, the 24 abilities and the five profiles. Not in the world yet; see its [README](content/demigods/README.md). |
 | `scripts/build.mjs` | `npm run build`: the sources into `dist/src/world/` and `dist/api/`. Plain Node, no dependencies, no engine needed. |
 | `scripts/check.mjs` | `npm run check`: builds, validates the result with the engine and its schemas, checks `schemas/` is the engine's, and writes `dist/tuning-import.json`. It checks the roster works, not that it is balanced: win rates are [jrpgbattle-balance](https://github.com/stardustsuperwizard/jrpgbattle-balance)'s. |
 | `scripts/openapi.mjs` | The API's OpenAPI description, which the build writes from the same content as the files. |
+| `scripts/demigods.mjs` | `npm run demigods [-- runs]`: the 40 demigod templates from `content/demigods/`, checked against a jrpg-battle checkout and, given runs, played against the gods. |
 | `schemas/` | The partytimeline world format's JSON Schemas, copied from the jrpg-battle release in `engine.json` (its `src/rulesets/partytimeline/schemas/`, decisions 0053, 0086) by `npm run schemas` (`scripts/schemas.mjs`). The API publishes them. Never edit them here: `npm run check` fails when they differ from the engine's. |
 | `tests/` | `npm test`: the build's own tests. |
 

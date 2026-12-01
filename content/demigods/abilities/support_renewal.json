@@ -1,0 +1,21 @@
+{
+  "id": "support_renewal",
+  "name": "Renewal",
+  "type": "ultimate",
+  "target": "all_allies",
+  "description": "Heals every ally 20% of its max HP, cleanses them, and revives the fallen at 20%.",
+  "effects": [
+    {
+      "type": "heal",
+      "pctMaxHp": 0.2
+    },
+    {
+      "type": "cleanse"
+    },
+    {
+      "type": "revive",
+      "on": "fallen_allies",
+      "pctMaxHp": 0.2
+    }
+  ]
+}

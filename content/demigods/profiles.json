@@ -1,0 +1,107 @@
+[
+  {
+    "id": "balanced",
+    "name": "Balanced",
+    "description": "The median god.",
+    "maxHp": 1150,
+    "mainAtk": 140,
+    "offAtk": 105,
+    "mainRes": 89,
+    "offRes": 66,
+    "spd": 102,
+    "critRate": 0.05,
+    "maxEnergy": 120,
+    "growth": {
+      "maxHp": 92,
+      "mainAtk": 12,
+      "offAtk": 9,
+      "mainRes": 7,
+      "offRes": 5,
+      "spd": 1
+    }
+  },
+  {
+    "id": "stalwart",
+    "name": "Stalwart",
+    "description": "Hard to bring down, slow to hit.",
+    "maxHp": 1450,
+    "mainAtk": 110,
+    "offAtk": 82,
+    "mainRes": 120,
+    "offRes": 90,
+    "spd": 94,
+    "critRate": 0.05,
+    "maxEnergy": 120,
+    "growth": {
+      "maxHp": 116,
+      "mainAtk": 10,
+      "offAtk": 7,
+      "mainRes": 10,
+      "offRes": 7,
+      "spd": 1
+    }
+  },
+  {
+    "id": "fierce",
+    "name": "Fierce",
+    "description": "Hits hardest, falls easiest.",
+    "maxHp": 1000,
+    "mainAtk": 160,
+    "offAtk": 120,
+    "mainRes": 68,
+    "offRes": 52,
+    "spd": 106,
+    "critRate": 0.1,
+    "maxEnergy": 120,
+    "growth": {
+      "maxHp": 80,
+      "mainAtk": 14,
+      "offAtk": 11,
+      "mainRes": 6,
+      "offRes": 4,
+      "spd": 1
+    }
+  },
+  {
+    "id": "swift",
+    "name": "Swift",
+    "description": "Acts often.",
+    "maxHp": 1000,
+    "mainAtk": 140,
+    "offAtk": 105,
+    "mainRes": 72,
+    "offRes": 54,
+    "spd": 120,
+    "critRate": 0.1,
+    "maxEnergy": 120,
+    "growth": {
+      "maxHp": 80,
+      "mainAtk": 12,
+      "offAtk": 9,
+      "mainRes": 6,
+      "offRes": 4,
+      "spd": 1
+    }
+  },
+  {
+    "id": "warded",
+    "name": "Warded",
+    "description": "Resists both kinds alike.",
+    "maxHp": 1200,
+    "mainAtk": 135,
+    "offAtk": 101,
+    "mainRes": 88,
+    "offRes": 88,
+    "spd": 98,
+    "critRate": 0.05,
+    "maxEnergy": 120,
+    "growth": {
+      "maxHp": 96,
+      "mainAtk": 12,
+      "offAtk": 9,
+      "mainRes": 7,
+      "offRes": 7,
+      "spd": 1
+    }
+  }
+]

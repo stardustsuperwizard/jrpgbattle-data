@@ -1,0 +1,19 @@
+{
+  "id": "guardian_earthbreaker",
+  "name": "Earthbreaker",
+  "type": "ultimate",
+  "target": "enemy",
+  "description": "Heavy DMG to an enemy, lowering its RES for 2 turns.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 4.2,
+      "toughness": 40
+    },
+    {
+      "type": "status",
+      "status": "res_down",
+      "duration": 2
+    }
+  ]
+}
