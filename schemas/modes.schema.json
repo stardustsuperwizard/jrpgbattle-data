@@ -117,7 +117,7 @@
               "minLength": 1
             }
           },
-          "description": "A plugin's wrapper (decision 0083), ranking's queue today: the mode exists only where that service runs."
+          "description": "A plugin's wrapper (decision 0083), ranking's queue today: the mode exists only where that service runs. Ranking's is `{ \"kind\": \"queue\", \"queue\": <id> }`, which may add `\"entry\": \"slot\"` (the queue enters a player's ranked slots, its mode previewing) and `\"hidden\": true` (an unrated queue, its ladder never shown), decision 0116."
         },
         "teams": {
           "type": "array",
