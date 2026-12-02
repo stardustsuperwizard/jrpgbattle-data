@@ -1,0 +1,20 @@
+{
+  "id": "controller_bewilder",
+  "name": "Bewilder",
+  "type": "skill",
+  "target": "enemy",
+  "description": "DMG to an enemy, with a 60% chance to Confuse it for 2 turns.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 2.3,
+      "toughness": 20
+    },
+    {
+      "type": "status",
+      "status": "confuse",
+      "duration": 2,
+      "chance": 0.6
+    }
+  ]
+}

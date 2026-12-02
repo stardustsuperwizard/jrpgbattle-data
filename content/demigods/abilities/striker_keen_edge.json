@@ -1,0 +1,15 @@
+{
+  "id": "striker_keen_edge",
+  "name": "Keen Edge",
+  "type": "basic",
+  "target": "enemy",
+  "description": "DMG to an enemy, ignoring 30% of its RES.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 1.1,
+      "toughness": 10,
+      "pierce": 30
+    }
+  ]
+}

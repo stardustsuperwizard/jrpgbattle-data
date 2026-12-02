@@ -1,0 +1,74 @@
+{
+  "guardian": {
+    "name": "Guardian",
+    "reach": "melee",
+    "abilities": {
+      "basic": [
+        "guardian_challenge",
+        "guardian_steadfast_blow"
+      ],
+      "skill": [
+        "guardian_phalanx",
+        "guardian_hold_the_line"
+      ],
+      "ultimate": [
+        "guardian_oath_of_the_aegis",
+        "guardian_earthbreaker"
+      ]
+    }
+  },
+  "striker": {
+    "name": "Striker",
+    "reach": "melee",
+    "abilities": {
+      "basic": [
+        "striker_keen_edge",
+        "striker_opening_cut"
+      ],
+      "skill": [
+        "striker_heroic_strike",
+        "striker_sweeping_blow"
+      ],
+      "ultimate": [
+        "striker_deathblow",
+        "striker_onslaught"
+      ]
+    }
+  },
+  "controller": {
+    "name": "Controller",
+    "reach": "ranged",
+    "abilities": {
+      "basic": [
+        "controller_hex",
+        "controller_snare"
+      ],
+      "skill": [
+        "controller_bewilder",
+        "controller_rending_wave"
+      ],
+      "ultimate": [
+        "controller_binding_ritual",
+        "controller_unmaking"
+      ]
+    }
+  },
+  "support": {
+    "name": "Support",
+    "reach": "ranged",
+    "abilities": {
+      "basic": [
+        "support_mending_strike",
+        "support_quickening_strike"
+      ],
+      "skill": [
+        "support_restore",
+        "support_battle_hymn"
+      ],
+      "ultimate": [
+        "support_renewal",
+        "support_blessing_of_olympus"
+      ]
+    }
+  }
+}

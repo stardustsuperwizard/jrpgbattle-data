@@ -1,0 +1,32 @@
+{
+  "id": "guardian_earthbreaker",
+  "name": "Earthbreaker",
+  "type": "ultimate",
+  "target": "blast",
+  "splash": 0.5,
+  "description": "Heavy DMG to an enemy and half to adjacent enemies, lowering their RES for 2 turns; the user draws attacks and takes 30% less DMG for 2 turns.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 5.0,
+      "toughness": 40
+    },
+    {
+      "type": "status",
+      "status": "res_down",
+      "duration": 2
+    },
+    {
+      "type": "status",
+      "status": "taunt",
+      "duration": 2,
+      "on": "self"
+    },
+    {
+      "type": "status",
+      "status": "guard",
+      "duration": 2,
+      "on": "self"
+    }
+  ]
+}

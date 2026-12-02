@@ -1,0 +1,19 @@
+{
+  "id": "striker_onslaught",
+  "name": "Onslaught",
+  "type": "ultimate",
+  "target": "all_enemies",
+  "description": "DMG to every enemy, leaving them Exposed for 2 turns.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 3.4,
+      "toughness": 20
+    },
+    {
+      "type": "status",
+      "status": "exposed",
+      "duration": 2
+    }
+  ]
+}

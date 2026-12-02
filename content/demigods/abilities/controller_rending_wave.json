@@ -1,0 +1,20 @@
+{
+  "id": "controller_rending_wave",
+  "name": "Rending Wave",
+  "type": "skill",
+  "target": "all_enemies",
+  "description": "DMG to every enemy, with a 50% chance to lower their RES for 2 turns.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 1.4,
+      "toughness": 15
+    },
+    {
+      "type": "status",
+      "status": "res_down",
+      "duration": 2,
+      "chance": 0.5
+    }
+  ]
+}

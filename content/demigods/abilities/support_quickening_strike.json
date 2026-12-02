@@ -1,0 +1,15 @@
+{
+  "id": "support_quickening_strike",
+  "name": "Quickening Strike",
+  "type": "basic",
+  "target": "enemy",
+  "spGain": 2,
+  "description": "DMG to an enemy, gaining 2 SP in place of 1.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 1,
+      "toughness": 10
+    }
+  ]
+}

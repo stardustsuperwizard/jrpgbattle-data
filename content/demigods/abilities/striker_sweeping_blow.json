@@ -1,0 +1,15 @@
+{
+  "id": "striker_sweeping_blow",
+  "name": "Sweeping Blow",
+  "type": "skill",
+  "target": "blast",
+  "splash": 0.5,
+  "description": "DMG to an enemy and half to adjacent enemies.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 3.2,
+      "toughness": 20
+    }
+  ]
+}

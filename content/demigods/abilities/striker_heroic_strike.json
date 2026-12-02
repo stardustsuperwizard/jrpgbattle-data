@@ -1,0 +1,15 @@
+{
+  "id": "striker_heroic_strike",
+  "name": "Heroic Strike",
+  "type": "skill",
+  "target": "enemy",
+  "description": "Heavy DMG to an enemy, with 30 penetration.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 4.6,
+      "toughness": 20,
+      "pen": 30
+    }
+  ]
+}

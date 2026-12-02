@@ -1,0 +1,15 @@
+{
+  "id": "striker_deathblow",
+  "name": "Deathblow",
+  "type": "ultimate",
+  "target": "enemy",
+  "description": "Massive DMG to an enemy, ignoring 50% of its RES.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 9.5,
+      "toughness": 30,
+      "pierce": 50
+    }
+  ]
+}

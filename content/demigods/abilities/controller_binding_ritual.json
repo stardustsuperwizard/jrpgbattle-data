@@ -1,0 +1,25 @@
+{
+  "id": "controller_binding_ritual",
+  "name": "Binding Ritual",
+  "type": "ultimate",
+  "target": "all_enemies",
+  "description": "DMG to every enemy, Slowing them for 2 turns, with a 40% chance to Freeze each.",
+  "effects": [
+    {
+      "type": "damage",
+      "mult": 2.2,
+      "toughness": 20
+    },
+    {
+      "type": "status",
+      "status": "freeze",
+      "duration": 1,
+      "chance": 0.4
+    },
+    {
+      "type": "status",
+      "status": "slow",
+      "duration": 2
+    }
+  ]
+}

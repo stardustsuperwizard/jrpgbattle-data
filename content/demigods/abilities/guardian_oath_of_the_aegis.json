@@ -1,0 +1,23 @@
+{
+  "id": "guardian_oath_of_the_aegis",
+  "name": "Oath of the Aegis",
+  "type": "ultimate",
+  "target": "all_allies",
+  "description": "Guards every ally for 1 turn, shields them for 2, and cleanses them.",
+  "effects": [
+    {
+      "type": "status",
+      "status": "guard",
+      "duration": 1
+    },
+    {
+      "type": "shield",
+      "flat": 60,
+      "duration": 2,
+      "resRatio": 0.6
+    },
+    {
+      "type": "cleanse"
+    }
+  ]
+}
